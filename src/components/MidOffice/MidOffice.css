@@ -385,6 +385,10 @@
   color: var(--color-ink-400);
 }
 
+.mo-story + .mo-story-gap {
+  margin-top: calc(1.25rem + 16px);
+}
+
 .mo-story {
   margin: 0 0 1.25rem;
   padding-left: 1rem;

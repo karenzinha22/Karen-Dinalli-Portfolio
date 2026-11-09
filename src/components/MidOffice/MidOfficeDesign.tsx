@@ -139,7 +139,7 @@ export function MidOfficeScreens() {
           environment with auto-advance, so that I can maintain momentum and complete work
           efficiently.
         </blockquote>
-        <article className="wp-card wp-outcomes">
+        <article className="wp-card wp-outcomes mo-story-gap">
           <h3>TASK LIST</h3>
           <ul>
             {storyTwoFeedback.map((item) => (
