@@ -37,7 +37,7 @@
 
 .projects-hero__headline {
   font-family: var(--font-serif);
-  font-size: var(--text-hero);
+  font-size: 4.5rem;
   font-weight: 400;
   line-height: var(--text-hero-lh);
   color: var(--color-ink);
@@ -172,7 +172,7 @@
   }
 
   .projects-hero__headline {
-    font-size: clamp(2.25rem, 10vw, 2.75rem);
+    font-size: 32px;
     line-height: var(--text-hero-lh);
   }
 

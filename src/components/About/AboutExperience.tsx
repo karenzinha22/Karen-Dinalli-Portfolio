@@ -19,10 +19,11 @@ export function AboutExperience() {
           </h2>
 
           <p className="about-work__copy reveal-stagger" data-delay="3">
-            I&apos;ve spent 5+ years designing digital products, starting in UX/UI
-            and growing into Product Design. Today, I work across research,
-            interaction design, product strategy and design systems, mostly within
-            the wonderfully complicated world of fintech.
+            12 years shaping visual experiences, now bringing that craft into the
+            world of Product Design. My approach combines visual thinking, user
+            empathy and problem-solving to make complex products feel simple.
+            Currently designing B2B fintech experiences at Ohpen, across mortgages,
+            lending, investments, savings and pensions.
           </p>
 
           <div className="about-work__actions reveal-stagger" data-delay="4">

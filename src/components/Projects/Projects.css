@@ -409,8 +409,7 @@
 /* ── Mobile — centered stack with breathing room ── */
 @media (max-width: 767px) {
   .project-intro {
-    padding-block: clamp(3rem, 8vh, 4.5rem);
-    padding-inline: var(--page-padding-min);
+    padding: 24px;
   }
 
   .project-intro__headline {

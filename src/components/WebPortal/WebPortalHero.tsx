@@ -23,7 +23,7 @@ export function WebPortalHero() {
             experience.
           </p>
           <p className="wp-hero__lede wp-m">
-            Transforming an existing high-stakes banking platform into a modern, intuitive
+            Transforming a complex legacy banking platform into a scalable, intuitive
             experience.
           </p>
         </div>

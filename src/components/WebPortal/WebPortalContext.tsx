@@ -38,8 +38,10 @@ export function WebPortalContext() {
                 clients.
               </p>
               <p className="wp-body wp-m">
-                The platform empowers teams to build stronger client relationships with clear,
-                accessible information and tools for fast, informed interactions.
+                The platform supports relationship management by giving teams access to client
+                information, activity history, and communication tools. The focus here is on{' '}
+                <H>clarity, accessibility, and enabling quick, informed interactions</H> with
+                clients.
               </p>
             </article>
             <article className="wp-card">
@@ -52,9 +54,11 @@ export function WebPortalContext() {
                 to reduce cognitive load and improve accuracy.
               </p>
               <p className="wp-body wp-m">
-                The platform supports complex workflows across orders, portfolios, products,
-                valuations, and reporting, with clear navigation and structured data to reduce
-                cognitive load and improve accuracy.
+                The platform facilitates more complex workflows such as order processing,
+                portfolio management, product handling, valuations, and reporting. These tasks
+                require{' '}
+                <H>efficient navigation, structured data presentation, and streamlined processes</H>{' '}
+                to reduce cognitive load and improve accuracy.
               </p>
             </article>
           </div>

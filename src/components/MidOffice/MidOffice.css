@@ -541,3 +541,9 @@
     width: min(85vw, calc(100% - 3.5rem));
   }
 }
+
+@media (max-width: 767px) {
+  .midoffice-page .wp-end {
+    padding: 64px 0;
+  }
+}

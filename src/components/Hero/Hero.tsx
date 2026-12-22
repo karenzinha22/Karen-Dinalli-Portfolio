@@ -14,7 +14,9 @@ export function Hero() {
                 </p>
 
                 <h1 id="hero-heading" className="hero__headline animate-fade-up" data-delay="2">
-                  <span>Curious by nature.</span>
+                  <span>
+                    Curious by <span className="hero__accent">nature.</span>
+                  </span>
                   <span>Structured by design.</span>
                 </h1>
               </div>

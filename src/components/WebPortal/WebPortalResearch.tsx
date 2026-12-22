@@ -40,15 +40,15 @@ export function WebPortalResearch() {
             <ul className="wp-stats wp-stats--mobile" style={{ listStyle: 'none', margin: 0, padding: 0 }}>
               <li className="wp-card wp-stat">
                 <p className="wp-stat__value">12</p>
-                <p className="wp-stat__label">Research sessions</p>
+                <p className="wp-stat__label">internal users interviewed during the initial research</p>
               </li>
               <li className="wp-card wp-stat">
                 <p className="wp-stat__value">7</p>
-                <p className="wp-stat__label">User roles</p>
+                <p className="wp-stat__label">Distinct user roles</p>
               </li>
               <li className="wp-card wp-stat">
-                <p className="wp-stat__value">3</p>
-                <p className="wp-stat__label">Operational teams</p>
+                <p className="wp-stat__value">23</p>
+                <p className="wp-stat__label">Usability issues identified</p>
               </li>
             </ul>
           </div>
@@ -159,29 +159,6 @@ const desktopRoleItems = [
   'Drove decisions through workshops and demos',
 ];
 
-const mobileRoleItems = [
-  {
-    n: '01',
-    title: 'FRAME THE PROBLEM',
-    body: 'Connected business goals, user evidence, and technical constraints into a clear design direction.',
-  },
-  {
-    n: '02',
-    title: 'LEAD THE EXPERIENCE DESIGN',
-    body: 'Mapped workflows, explored information architecture, prototyped core journeys, and validated decisions with users.',
-  },
-  {
-    n: '03',
-    title: 'ALIGN A MULTIDISCIPLINARY TEAM',
-    body: 'Worked closely with product managers, developers, researchers, and designers to sequence the work and build shared ownership.',
-  },
-  {
-    n: '04',
-    title: 'CREATE SCALABLE PATTERNS',
-    body: 'Translated the redesign into reusable interaction and interface patterns for the wider platform.',
-  },
-];
-
 export function WebPortalRole() {
   return (
     <section className="wp-section" aria-labelledby="wp-role-heading">
@@ -192,41 +169,26 @@ export function WebPortalRole() {
             <h2 id="wp-role-heading" className="wp-h2">
               Driving structure, clarity, and scalability
             </h2>
-            <div className="wp-d">
-              <p className="wp-body">
-                We were brought in to evaluate the current experience and identify opportunities to
-                transform the Web Portal into a <H>modern, user-centered product</H> aligned with
-                Ohpen's brand and future vision.
-              </p>
-              <p className="wp-body">
-                My role focused on bridging the gap between business goals, technical constraints,
-                and user needs —{' '}
-                <H>
-                  analyzing existing user flows, identifying friction points, and reframing
-                  challenges from a UX/UI perspective
-                </H>{' '}
-                to uncover meaningful design opportunities.
-              </p>
-            </div>
+            <p className="wp-body">
+              We were brought in to evaluate the current experience and identify opportunities to
+              transform the Web Portal into a <H>modern, user-centered product</H> aligned with
+              Ohpen's brand and future vision.
+            </p>
+            <p className="wp-body">
+              My role focused on bridging the gap between business goals, technical constraints,
+              and user needs —{' '}
+              <H>
+                analyzing existing user flows, identifying friction points, and reframing
+                challenges from a UX/UI perspective
+              </H>{' '}
+              to uncover meaningful design opportunities.
+            </p>
           </div>
-          <ul className="wp-role-list wp-d">
+          <ul className="wp-role-list">
             {desktopRoleItems.map((item) => (
               <li key={item}>
                 <span className="wp-dot" aria-hidden="true" />
                 {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div className="wp-m">
-          <ul className="wp-role-list" style={{ marginTop: '1.25rem' }}>
-            {mobileRoleItems.map((item) => (
-              <li key={item.n}>
-                <span className="wp-num">{item.n}</span>
-                <div>
-                  <strong>{item.title}</strong>
-                  <p className="wp-body">{item.body}</p>
-                </div>
               </li>
             ))}
           </ul>

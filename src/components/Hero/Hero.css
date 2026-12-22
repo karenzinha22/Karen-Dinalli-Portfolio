@@ -72,15 +72,19 @@
 
 .hero__headline {
   font-family: var(--font-serif);
-  font-size: var(--text-hero);
+  font-size: 4.5rem;
   font-weight: 400;
   line-height: var(--text-hero-lh);
   color: var(--color-ink);
   margin: 0;
 }
 
-.hero__headline span {
+.hero__headline > span {
   display: block;
+}
+
+.hero__accent {
+  color: var(--color-vermilion);
 }
 
 .hero__description {
@@ -158,7 +162,7 @@
   }
 
   .hero__headline {
-    font-size: var(--text-hero);
+    font-size: 4.5rem;
   }
 
   .hero__description {
@@ -254,7 +258,7 @@
   }
 
   .hero__headline {
-    font-size: clamp(2.25rem, 10vw, 2.75rem);
+    font-size: 32px;
   }
 
   .hero__description {

@@ -13,7 +13,7 @@
 
 .experiments__headline {
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 400;
   line-height: 0.95;
   color: var(--color-ink);
@@ -157,6 +157,10 @@
     text-align: center;
     max-width: none;
     width: 100%;
+  }
+
+  .experiments__headline {
+    font-size: 32px;
   }
 
   .experiments__copy {

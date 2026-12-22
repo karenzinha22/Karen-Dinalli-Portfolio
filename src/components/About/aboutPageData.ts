@@ -11,7 +11,7 @@ export const experience = [
     role: 'Product Designer',
   },
   {
-    years: '2021 - Jul 2023',
+    years: 'Jun 2021 - Jul 2023',
     company: 'Ohpen',
     role: 'UX/UI Designer',
   },
