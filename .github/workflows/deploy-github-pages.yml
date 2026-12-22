@@ -33,8 +33,22 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Add GitHub Pages SPA fallback
+      - name: Add GitHub Pages route files
         run: |
+          # Folder indexes make /about/ and similar paths return 200.
+          # Matching .html files make the current no-slash URLs return 200,
+          # because GitHub Pages otherwise redirects /about to /about/.
+          mkdir -p dist/about dist/projects/applicants dist/projects/webportal dist/projects/midoffice
+          cp dist/index.html dist/about/index.html
+          cp dist/index.html dist/about.html
+          cp dist/index.html dist/projects/index.html
+          cp dist/index.html dist/projects.html
+          cp dist/index.html dist/projects/applicants/index.html
+          cp dist/index.html dist/projects/applicants.html
+          cp dist/index.html dist/projects/webportal/index.html
+          cp dist/index.html dist/projects/webportal.html
+          cp dist/index.html dist/projects/midoffice/index.html
+          cp dist/index.html dist/projects/midoffice.html
           cp dist/index.html dist/404.html
           touch dist/.nojekyll
 
