@@ -1,0 +1,25 @@
+const base = '/images/case-studies/applicants';
+
+export const assets = {
+  hero: `${base}/1-personal-details.png`,
+  beforeApplicants: `${base}/flow-1.png`,
+  beforePersonal: `${base}/flow-2.png`,
+  walkthrough: `${base}/applicants-walkthrough.mp4`,
+  walkthroughPoster: `${base}/applicants-walkthrough-poster.jpg`,
+  solutionWalkthrough: `${base}/applicant-solution.mp4`,
+  solutionWalkthroughPoster: `${base}/applicant-solution-poster.jpg`,
+  datadog: `${base}/datadog-dashboard.png`,
+  replay: `${base}/session-replay.png`,
+  option1: `${base}/option-1.png`,
+  option2: `${base}/option-2.png`,
+  expectations: `${base}/1-personal-details.png`,
+  progress: `${base}/2-address-history.png`,
+  attention: `${base}/3-personal-details-warning.png`,
+  missingFields: `${base}/4-missing-fields.png`,
+  visibility: `${base}/visibility.svg`,
+  feedback: `${base}/feedback.svg`,
+  guidance: `${base}/guidance.svg`,
+  designSystem: `${base}/design-system.png`,
+  designSystemMobile: `${base}/design-system-mobile.png`,
+  designSystemMobileZoom: `${base}/design-system-mobile-2.png`,
+};

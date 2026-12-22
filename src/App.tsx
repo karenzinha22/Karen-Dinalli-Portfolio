@@ -5,6 +5,7 @@ import { AboutPage } from './pages/AboutPage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { WebPortalPage } from './pages/WebPortalPage';
 import { MidOfficePage } from './pages/MidOfficePage';
+import { ApplicantsPage } from './pages/ApplicantsPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -28,6 +29,7 @@ export function App() {
         <Route path="/projects" element={<ProjectsPage />} />
         <Route path="/projects/webportal" element={<WebPortalPage />} />
         <Route path="/projects/midoffice" element={<MidOfficePage />} />
+        <Route path="/projects/applicants" element={<ApplicantsPage />} />
       </Routes>
     </BrowserRouter>
   );

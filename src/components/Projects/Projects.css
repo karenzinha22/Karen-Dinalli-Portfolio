@@ -129,17 +129,23 @@
 .project-card {
   display: grid;
   grid-template-columns: minmax(0, 458px) minmax(0, 1fr);
-  gap: clamp(1.5rem, 3vw, 2.5rem);
+  column-gap: clamp(1.5rem, 3vw, 2.5rem);
   align-items: center;
   padding-block: clamp(1rem, 2vh, 1.5rem);
 }
 
-.project-card__content {
+.project-card__copy,
+.project-card__intro,
+.project-card__details {
   display: flex;
   flex-direction: column;
   gap: clamp(1rem, 2vh, 1.5rem);
-  padding-right: clamp(1rem, 3vw, 2.5rem);
+  min-width: 0;
+}
+
+.project-card__copy {
   max-width: 418px;
+  padding-right: clamp(1rem, 3vw, 2.5rem);
 }
 
 .project-card__number {
@@ -226,13 +232,28 @@
   margin-top: -0.5rem;
 }
 
-.project-card__categories {
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0 0 clamp(0.5rem, 1.5vh, 2rem);
+  list-style: none;
+}
+
+.project-card__tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid #d8d0c2;
+  border-radius: 6px;
+  background: #fcfbf8;
+  color: var(--color-ink);
   font-size: 14px;
   font-weight: 500;
   line-height: 1.2;
-  color: var(--color-ink);
-  margin: 0;
-  padding-bottom: clamp(0.5rem, 1.5vh, 2rem);
 }
 
 .project-card__description {
@@ -359,11 +380,10 @@
 @media (min-width: 768px) and (max-width: 1024px) {
   .project-card {
     grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-    gap: clamp(1rem, 2vw, 1.5rem);
-    align-items: center;
+    column-gap: clamp(1rem, 2vw, 1.5rem);
   }
 
-  .project-card__content {
+  .project-card__copy {
     max-width: none;
     padding-right: clamp(0.5rem, 1.5vw, 1rem);
   }
@@ -407,21 +427,40 @@
   }
 
   .project-card {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: clamp(1.5rem, 4vh, 2.5rem);
     padding-block: clamp(2rem, 5vh, 3rem);
   }
 
-  .project-card__content {
+  .project-card__copy {
+    display: contents;
     max-width: none;
     padding-right: 0;
-    order: 1;
+  }
+
+  .project-card__intro,
+  .project-card__details {
+    align-items: center;
     width: 100%;
+  }
+
+  .project-card__intro {
+    order: 1;
   }
 
   .project-card__visual {
     order: 2;
     width: 100%;
+  }
+
+  .project-card__details {
+    order: 3;
+  }
+
+  .project-card__tags {
+    justify-content: center;
   }
 
   .project-card__cta {

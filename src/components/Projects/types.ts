@@ -15,7 +15,7 @@ export type Project = {
   name: string;
   statement: string;
   accent: ProjectAccent;
-  categories: string;
+  tags: string[];
   description: ProjectDescription;
   ctaLabel: string;
   ctaHref?: string;

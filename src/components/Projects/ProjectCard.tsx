@@ -53,48 +53,58 @@ export function ProjectCard({ project }: ProjectCardProps) {
       className={`project-card reveal project-card--${project.accent}`}
       aria-labelledby={`project-${project.id}-title`}
     >
-      <div className="project-card__content reveal-stagger">
-        <p className={`project-card__number project-card__number--${project.accent}`}>
-          {project.number}
-        </p>
+      <div className="project-card__copy">
+        <div className="project-card__intro reveal-stagger">
+          <p className={`project-card__number project-card__number--${project.accent}`}>
+            {project.number}
+          </p>
 
-        <h3 id={`project-${project.id}-title`} className="project-card__name">
-          {projectHref ? (
-            <a href={projectHref} className="project-card__title-link">
-              {project.name}
-            </a>
-          ) : (
-            project.name
-          )}
-        </h3>
+          <h3 id={`project-${project.id}-title`} className="project-card__name">
+            {projectHref ? (
+              <a href={projectHref} className="project-card__title-link">
+                {project.name}
+              </a>
+            ) : (
+              project.name
+            )}
+          </h3>
 
-        <p className={`project-card__statement project-card__statement--${project.accent}`}>
-          {project.statement}
-        </p>
-
-        <Divider variant="short" className="project-card__divider" />
-
-        <p className="project-card__categories">{project.categories}</p>
-
-        <div className="project-card__description">
-          {project.description.paragraphs.map((paragraph) =>
-            renderParagraph(paragraph, project.accent),
-          )}
+          <p className={`project-card__statement project-card__statement--${project.accent}`}>
+            {project.statement}
+          </p>
         </div>
 
-        {project.ctaIcon === false ? (
-          <p className="project-card__coming-soon">{project.ctaLabel}</p>
-        ) : (
-          <Button
-            variant="secondary"
-            href={projectHref!}
-            arrowDirection="right"
-            icon
-            className="project-card__cta button--flush-start"
-          >
-            {project.ctaLabel}
-          </Button>
-        )}
+        <div className="project-card__details reveal-stagger">
+          <Divider variant="short" className="project-card__divider" />
+
+          <ul className="project-card__tags">
+            {project.tags.map((tag) => (
+              <li key={tag} className="project-card__tag">
+                {tag}
+              </li>
+            ))}
+          </ul>
+
+          <div className="project-card__description">
+            {project.description.paragraphs.map((paragraph) =>
+              renderParagraph(paragraph, project.accent),
+            )}
+          </div>
+
+          {project.ctaIcon === false ? (
+            <p className="project-card__coming-soon">{project.ctaLabel}</p>
+          ) : (
+            <Button
+              variant="secondary"
+              href={projectHref!}
+              arrowDirection="right"
+              icon
+              className="project-card__cta button--flush-start"
+            >
+              {project.ctaLabel}
+            </Button>
+          )}
+        </div>
       </div>
 
       <div className="project-card__visual reveal-stagger" data-delay="2">

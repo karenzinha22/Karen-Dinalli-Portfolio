@@ -2,13 +2,30 @@ import type { Project } from './types';
 
 export const projects: Project[] = [
   {
-    id: 'webportal',
+    id: 'applicants',
     number: '01',
+    name: 'APPLICANTS',
+    statement: 'One mortgage case. Multiple applicants. One overlooked detail.',
+    accent: 'dust',
+    tags: ['Feature improvement', 'AI', 'Product design'],
+    description: {
+      paragraphs: [
+        'How I redesigned a multi-applicant mortgage journey to help brokers spot missing information, reduce confusion and move forward with confidence.',
+      ],
+    },
+    ctaLabel: 'VIEW CASE STUDY',
+    ctaHref: '/projects/applicants',
+    imageSrc: '/images/projects/applicants.png',
+    imageAlt: 'Broker Portal personal details with two applicants and a 2026 editorial graphic',
+  },
+  {
+    id: 'webportal',
+    number: '02',
     name: 'WEBPORTAL',
     statement:
       "When everything is connected, finding your way shouldn't be complicated.",
     accent: 'vermilion',
-    categories: 'PRODUCT STRATEGY · IA · PRODUCT DESIGN',
+    tags: ['Product strategy', 'IA', 'Product design'],
     description: {
       paragraphs: [
         'Web Portal is a strategic redesign of Ohpen’s client portal, turning a legacy interface into a fast, modern, and scalable experience.',
@@ -29,11 +46,11 @@ export const projects: Project[] = [
   },
   {
     id: 'midoffice',
-    number: '02',
+    number: '03',
     name: 'MIDOFFICE',
     statement: 'Making a legacy mortgage platform feel less complicated.',
     accent: 'ochre',
-    categories: 'PRODUCT DESIGN · UX RESEARCH · UX/UI',
+    tags: ['Product design', 'UX research', 'Re-design'],
     description: {
       paragraphs: [
         'Redesigning the MidOffice Portal, a key platform supporting mortgage origination and contract variations.',
@@ -56,11 +73,11 @@ export const projects: Project[] = [
   },
   {
     id: 'credit-manager',
-    number: '03',
+    number: '04',
     name: 'CREDIT MANAGER',
     statement: 'Making the next step easier to see.',
     accent: 'dust',
-    categories: 'PRODUCT DESIGN · UX/UI · RESEARCH',
+    tags: ['Product design', 'UX research', 'New platform'],
     description: {
       paragraphs: [
         [
@@ -73,7 +90,7 @@ export const projects: Project[] = [
         ],
       ],
     },
-    ctaLabel: 'IN PRODUCTION',
+    ctaLabel: 'COMING SOON!',
     ctaIcon: false,
     imageSrc: '/images/projects/credit-manager.png',
     imageAlt: 'Credit Manager interface mockup with editorial year graphic',
@@ -81,6 +98,7 @@ export const projects: Project[] = [
 ];
 
 export const editorialQuotes = [
+  'Good design earns trust: better questions, not perfect answers.',
   "I'm interested in the messy part before the interface becomes clean.",
   'Before designing the answer, I want to understand the question.',
 ];
