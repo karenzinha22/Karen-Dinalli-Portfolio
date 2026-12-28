@@ -12,7 +12,7 @@ export function ProjectsPage() {
   return (
     <>
       <Navbar />
-      <main className="projects-page page-start">
+      <main id="main-content" className="projects-page page-start" tabIndex={-1}>
         <ProjectsHero />
 
         <section
@@ -31,8 +31,10 @@ export function ProjectsPage() {
         </section>
 
         <EditorialStatement>
-          Make complex things feel considered.{' '}
-          <span className="editorial-statement__accent">
+          <span className="projects-editorial__line">
+            Make complex things feel considered.
+          </span>
+          <span className="editorial-statement__accent projects-editorial__line">
             Clarity creates momentum.
           </span>
         </EditorialStatement>

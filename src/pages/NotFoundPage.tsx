@@ -1,23 +1,13 @@
-import { useEffect } from 'react';
 import { Navbar } from '../components/Navbar/Navbar';
 import { Footer } from '../components/Footer/Footer';
 import { Button } from '../components/Button/Button';
 import './NotFoundPage.css';
 
 export function NotFoundPage() {
-  useEffect(() => {
-    const previousTitle = document.title;
-    document.title = 'Page not found · Karen Dinalli';
-
-    return () => {
-      document.title = previousTitle;
-    };
-  }, []);
-
   return (
     <>
       <Navbar />
-      <main className="not-found-page page-start">
+      <main id="main-content" className="not-found-page page-start" tabIndex={-1}>
         <div className="page-container not-found-page__inner">
           <p className="not-found-page__eyebrow">404</p>
           <h1 className="not-found-page__heading">This page could not be found.</h1>

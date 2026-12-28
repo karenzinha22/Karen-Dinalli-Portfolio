@@ -14,17 +14,9 @@ export function AboutTransition() {
           id="about-transition-heading"
           className="about-transition__headline reveal-stagger"
         >
-          Structured mind. Curious soul.
+          <span className="about-transition__headline-lead">Structured mind. </span>
+          <span className="about-transition__headline-accent">Curious soul.</span>
         </h2>
-        <div className="about-transition__figure reveal-stagger" data-delay="2">
-          <img
-            src="/images/about/transition-figure.png"
-            alt=""
-            className="about-transition__image"
-            width={498}
-            height={280}
-          />
-        </div>
       </div>
     </section>
   );

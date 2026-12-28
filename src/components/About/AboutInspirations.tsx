@@ -35,11 +35,17 @@ export function AboutInspirations() {
 
         <div ref={visualRef} className="about-inspire__visual reveal">
           <figure className="about-inspire__collage">
-            <img
-              src="/images/about/inspiration-collage.svg"
-              alt="Editorial collage of architecture, mountains, coffee, and running"
-              className="about-inspire__collage-image"
-            />
+            <picture>
+              <source
+                media="(min-width: 768px) and (max-width: 1024px)"
+                srcSet="/images/about/inspiration-collage.png"
+              />
+              <img
+                src="/images/about/inspiration-collage.svg"
+                alt="Editorial collage of architecture, mountains, coffee, and running"
+                className="about-inspire__collage-image"
+              />
+            </picture>
           </figure>
         </div>
 

@@ -1,13 +1,5 @@
 /* Shared responsive utilities — mobile centering, tablet gutters */
 
-/* Full-bleed dark blocks align with tablet page gutters */
-@media (min-width: 768px) and (max-width: 1024px) {
-  .project-intro,
-  .about-transition {
-    padding-inline: var(--page-padding-tablet);
-  }
-}
-
 /* Mobile — center content (iPhone 16 / ≤767px) */
 @media (max-width: 767px) {
   .hero__grid,
@@ -15,9 +7,9 @@
   .hero__intro,
   .hero__actions,
   .hero__description,
-  .project-card,
-  .project-card__content,
-  .about-section__content,
+  .about-section__lead,
+  .about-section__description,
+  .about-section__outro,
   .about-section__visual,
   .site-footer__content,
   .site-footer__artwork,
@@ -28,14 +20,14 @@
   .hero__content,
   .hero__intro,
   .hero__actions,
-  .project-card__content,
-  .about-section__content,
+  .about-section__lead,
+  .about-section__description,
+  .about-section__outro,
   .site-footer__content {
     align-items: center;
   }
 
   .hero__visual,
-  .project-card__visual,
   .about-section__visual,
   .site-footer__artwork {
     justify-content: center;
@@ -49,6 +41,12 @@
   .button--flush-start {
     padding-inline-start: var(--button-padding-x);
     justify-content: center;
+  }
+
+  .project-card .button--flush-start,
+  .experiment-card .button--flush-start {
+    padding-inline-start: 0;
+    justify-content: flex-start;
   }
 
   /* Section label + horizontal divider (matches OUTSIDE THE SCREEN / SELECTED WORK) */

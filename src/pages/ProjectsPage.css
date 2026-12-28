@@ -1,3 +1,17 @@
 .projects-page {
   background-color: var(--color-paper);
 }
+
+.projects-page .projects-editorial__line {
+  display: block;
+}
+
+@media (min-width: 1025px) {
+  .projects-page .editorial-statement__text {
+    max-width: none;
+  }
+
+  .projects-page .projects-editorial__line {
+    white-space: nowrap;
+  }
+}

@@ -16,7 +16,7 @@ export function ApplicantsPage() {
   return (
     <>
       <Navbar />
-      <main className="applicants-page">
+      <main id="main-content" className="applicants-page" tabIndex={-1}>
         <ApplicantsHero />
         <ApplicantsProduct />
         <ApplicantsProblem />

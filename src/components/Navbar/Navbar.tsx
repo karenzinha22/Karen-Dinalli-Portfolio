@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router';
 import { useScrolled } from '../../hooks/useScrolled';
 import './Navbar.css';
@@ -15,6 +15,8 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Projects', to: '/projects', id: 'projects' },
   { label: 'About', to: '/about', id: 'about' },
 ];
+
+const BACKGROUND_SELECTOR = 'main, footer, .navbar__inner, .skip-link';
 
 function MenuIcon() {
   return (
@@ -56,9 +58,30 @@ function CloseIcon() {
   );
 }
 
+function getMenuFocusable(panel: HTMLElement) {
+  return [
+    ...panel.querySelectorAll<HTMLElement>(
+      'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+    ),
+  ].filter((element) => !element.hasAttribute('disabled') && element.tabIndex !== -1);
+}
+
+function setBackgroundInert(inert: boolean) {
+  document.querySelectorAll(BACKGROUND_SELECTOR).forEach((node) => {
+    if (inert) {
+      node.setAttribute('inert', '');
+    } else {
+      node.removeAttribute('inert');
+    }
+  });
+}
+
 export function Navbar() {
   const scrolled = useScrolled();
   const [menuOpen, setMenuOpen] = useState(false);
+  const menuTriggerRef = useRef<HTMLButtonElement>(null);
+  const menuCloseRef = useRef<HTMLButtonElement>(null);
+  const menuPanelRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     document.body.style.overflow = menuOpen ? 'hidden' : '';
@@ -68,14 +91,51 @@ export function Navbar() {
   }, [menuOpen]);
 
   useEffect(() => {
+    if (!menuOpen) {
+      setBackgroundInert(false);
+      return;
+    }
+
+    setBackgroundInert(true);
+
+    const focusCloseButton = () => {
+      menuCloseRef.current?.focus();
+    };
+    focusCloseButton();
+    const focusFrame = window.requestAnimationFrame(focusCloseButton);
+
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && menuOpen) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
         setMenuOpen(false);
+        return;
+      }
+
+      if (event.key !== 'Tab' || !menuPanelRef.current) return;
+
+      const focusable = getMenuFocusable(menuPanelRef.current);
+      if (focusable.length === 0) return;
+
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement;
+
+      if (event.shiftKey && active === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && active === last) {
+        event.preventDefault();
+        first.focus();
       }
     };
 
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      window.cancelAnimationFrame(focusFrame);
+      window.removeEventListener('keydown', onKeyDown);
+      setBackgroundInert(false);
+      menuTriggerRef.current?.focus();
+    };
   }, [menuOpen]);
 
   const closeMenu = () => setMenuOpen(false);
@@ -120,6 +180,7 @@ export function Navbar() {
         </nav>
 
         <button
+          ref={menuTriggerRef}
           type="button"
           className="navbar__menu-toggle"
           aria-label={menuOpen ? 'Close menu' : 'Open menu'}
@@ -138,6 +199,7 @@ export function Navbar() {
         onClick={closeMenu}
       >
         <div
+          ref={menuPanelRef}
           className="navbar__mobile-panel"
           role="dialog"
           aria-modal="true"
@@ -160,6 +222,7 @@ export function Navbar() {
               />
             </Link>
             <button
+              ref={menuCloseRef}
               type="button"
               className="navbar__menu-toggle"
               aria-label="Close menu"

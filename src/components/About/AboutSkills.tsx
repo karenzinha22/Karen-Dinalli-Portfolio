@@ -1,6 +1,6 @@
 import { SelectedWorkHeader } from '../Projects/SelectedWorkHeader';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
-import { dailyTools, skillColumns } from './aboutPageData';
+import { dailyToolRows, skillColumns } from './aboutPageData';
 
 const skillIcons = {
   cloud: '/icons/skill-cloud.png',
@@ -59,19 +59,33 @@ export function AboutSkills() {
 
         <div ref={toolsRef} className="about-skills__tools reveal">
           <div className="about-skills__tools-label">
-            <p className="about-skills__tools-title">
-              <span className="about-skills__tools-title-desktop">TOOLS</span>
-              <span className="about-skills__tools-title-mobile">TOOLBOX</span>
-            </p>
+            <p className="about-skills__tools-title">TOOLS</p>
             <p className="about-skills__tools-caption">I use daily</p>
+            <span className="about-skills__tools-rule" aria-hidden="true" />
           </div>
-          <ul className="about-skills__tags">
-            {dailyTools.map((tool) => (
-              <li key={tool}>
-                <span className="about-skills__tag">{tool}</span>
-              </li>
-            ))}
-          </ul>
+          {(
+            [
+              ['desktop', dailyToolRows.desktop],
+              ['tablet', dailyToolRows.tablet],
+              ['narrow', dailyToolRows.narrowTablet],
+              ['mobile', dailyToolRows.mobile],
+            ] as const
+          ).map(([breakpoint, rows]) => (
+            <div
+              key={breakpoint}
+              className={`about-skills__tag-rows about-skills__tag-rows--${breakpoint}`}
+            >
+              {rows.map((row) => (
+                <ul key={row.join('-')} className="about-skills__tags">
+                  {row.map((tool) => (
+                    <li key={tool}>
+                      <span className="about-skills__tag">{tool}</span>
+                    </li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          ))}
         </div>
         </div>
       </div>

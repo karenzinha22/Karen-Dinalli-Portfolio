@@ -31,13 +31,19 @@
   animation-delay: calc(var(--stagger-step) * 4);
 }
 
-/* Scroll reveal (for future sections) */
+/* Scroll reveal: visible by default so content remains available without JS.
+   html.js enables the hidden start state used by the observer animation. */
 .reveal {
-  opacity: 0;
-  transform: translateY(16px);
+  opacity: 1;
+  transform: none;
   transition:
     opacity var(--duration-slow) var(--ease-out),
     transform var(--duration-slow) var(--ease-out);
+}
+
+html.js .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
 }
 
 .reveal.is-visible {
@@ -49,12 +55,10 @@
   0%,
   100% {
     transform: translateY(0);
-    opacity: 0.7;
   }
 
   50% {
     transform: translateY(4px);
-    opacity: 1;
   }
 }
 
@@ -71,7 +75,9 @@
     transition: none;
   }
 
-  .reveal .reveal-stagger {
+  .reveal .reveal-stagger,
+  html.js .reveal:not(.is-visible),
+  html.js .reveal .reveal-stagger {
     opacity: 1;
     transform: none;
     transition: none;

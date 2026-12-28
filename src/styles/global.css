@@ -8,6 +8,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: var(--navbar-height);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -47,7 +48,37 @@ button {
   padding: 0;
 }
 
-/* Section anchor offset for fixed navbar */
-section[id] {
+/* Anchor offset for the fixed navbar */
+section[id],
+article[id] {
   scroll-margin-top: var(--navbar-height);
+}
+
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 16px;
+  z-index: 1100;
+  padding: 8px 14px;
+  border-radius: var(--button-radius);
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  transform: translateY(-120%);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: calc(var(--navbar-height) + 8px);
+  transform: translateY(0);
+  outline: 2px solid var(--color-vermilion);
+  outline-offset: 2px;
+}
+
+#main-content:focus {
+  outline: none;
 }

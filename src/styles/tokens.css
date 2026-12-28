@@ -8,6 +8,12 @@
   --color-vermilion: #c94a3a;
   --color-ochre: #c49a52;
   --color-dust: #71899a;
+  /* Darker text-only variants that keep the palette and meet WCAG AA on paper/white */
+  --color-vermilion-text: #b84436;
+  --color-ochre-text: #856428;
+  --color-dust-text: #566c7c;
+  --color-experiment-gold: #866830;
+  --color-footer-text: #ffffff;
   --color-paper-rgb: 245, 241, 232;
   --color-navbar-glass: rgba(252, 251, 248, 0.65);
 
@@ -33,12 +39,41 @@
   /* Typography scale — desktop */
   --text-hero: clamp(4.5rem, 5.2vw, 5rem); /* 72–80px */
   --text-hero-lh: 1.05;
-  --text-hero-support: 1.25rem; /* 20px */
-  --text-body: 1rem; /* 16px */
+  --text-hero-support: 1.25rem; /* 20px — case study pages */
+  --text-body: 1rem; /* 16px — case study pages */
   --text-body-lg: 1.125rem; /* 18px */
+
+  /* Portfolio type scale — Home, About, Projects */
+  --text-h1-size: 72px;
+  --text-h2-size: 64px;
+  --text-h2-lh: 1.05;
+  --text-label-size: 24px;
+  --text-label-lh: 1.2;
+  --text-support-size: 20px;
+  --text-body-size: 16px;
+  --text-body-lh: 1.65;
+  --text-compact-size: 14px;
+  --text-card-statement-size: 40px;
+  --text-card-statement-lh: 1.12;
+  --text-card-title-size: 16px;
+  --text-meta-size: 14px;
+  --text-meta-lh: 1.2;
+  --text-footer-size: 72px;
+  --text-footer-lh: 1.05;
+  --text-pull-size: 24px;
+  --text-collect-size: 56px;
+  --text-experiments-intro-size: 18px;
 
   /* Hero eyebrow → headline gap (desktop target ≈ 24px) */
   --hero-eyebrow-headline-gap: 24px;
+
+  /* Dark editorial phrases — shared across Home, Projects, and About */
+  --editorial-phrase-size: 46px;
+  --editorial-phrase-leading: 1.2;
+  --editorial-dark-height: 526px;
+  --editorial-dark-pad-inline: 24px;
+  --editorial-dark-pad-block: 40px;
+  --editorial-intro-gap: 24px;
 
   /* Hero spacing — shared rhythm, not a full-viewport fill */
   --hero-top-offset: clamp(2rem, 5vh, 3.5rem);
@@ -61,7 +96,9 @@
 
   /* Button */
   --button-gap: 10px;
-  --button-padding-x: 12px;
+  --button-padding-x: 14px;
+  --button-font-size: 16px;
+  --button-padding-y: 6px;
   --button-radius: 4px;
   --button-shadow:
     0 1px 1px rgba(0, 0, 0, 0.03),
@@ -79,4 +116,47 @@
   --duration-normal: 250ms;
   --duration-slow: 500ms;
   --stagger-step: 80ms;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  :root {
+    --text-h1-size: 48px;
+    --text-h2-size: 46px;
+    --text-h2-lh: 1.12;
+    --text-label-size: 18px;
+    --text-support-size: 18px;
+    --text-body-size: 16px;
+    --text-card-statement-size: 32px;
+    --text-card-statement-lh: 1.2;
+    --text-card-title-size: 16px;
+    --text-meta-size: 14px;
+    --text-footer-size: 46px;
+    --text-footer-lh: 1.12;
+    --text-pull-size: 20px;
+    --text-collect-size: 32px;
+    --text-experiments-intro-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --text-h1-size: 32px;
+    --text-h2-size: 32px;
+    --text-h2-lh: 1.05;
+    --text-label-size: 16px;
+    --text-support-size: 16px;
+    --text-body-size: 14px;
+    --text-card-statement-size: 24px;
+    --text-card-statement-lh: 1.32;
+    --text-card-title-size: 14px;
+    --text-meta-size: 12px;
+    --text-footer-size: 32px;
+    --text-footer-lh: 1.05;
+    --text-pull-size: 20px;
+    --text-collect-size: 32px;
+    --text-experiments-intro-size: 14px;
+    --button-padding-x: 12px;
+    --button-font-size: 14px;
+    --button-padding-y: 4px;
+  }
 }

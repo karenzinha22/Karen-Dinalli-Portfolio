@@ -1,8 +1,7 @@
-import { useHref } from 'react-router';
+import { Link } from 'react-router';
 import { Button } from '../Button/Button';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import type { DescriptionPart, Project } from './types';
-import { Divider } from './Divider';
 import './Projects.css';
 
 function isInAppPath(href: string) {
@@ -13,7 +12,7 @@ type ProjectCardProps = {
   project: Project;
 };
 
-function renderParagraph(parts: string | DescriptionPart[], accent: Project['accent']) {
+function renderParagraph(parts: string | DescriptionPart[]) {
   if (typeof parts === 'string') {
     return <p>{parts}</p>;
   }
@@ -22,10 +21,7 @@ function renderParagraph(parts: string | DescriptionPart[], accent: Project['acc
     <p>
       {parts.map((part, index) =>
         part.highlight ? (
-          <span
-            key={index}
-            className={`project-card__highlight project-card__highlight--${accent}`}
-          >
+          <span key={index} className="project-card__highlight">
             {part.text}
           </span>
         ) : (
@@ -43,8 +39,18 @@ export function ProjectCard({ project }: ProjectCardProps) {
       ? undefined
       : (project.ctaHref ?? `#${project.id}`);
   const appPath = rawHref && isInAppPath(rawHref) ? rawHref : null;
-  const routedHref = useHref(appPath ?? '/');
-  const projectHref = rawHref === undefined ? undefined : appPath ? routedHref : rawHref;
+  const projectHref = rawHref;
+
+  const image = (
+    <div className="project-card__image-frame">
+      <img
+        src={project.imageSrc}
+        alt={project.imageAlt}
+        className="project-card__image"
+        loading="lazy"
+      />
+    </div>
+  );
 
   return (
     <article
@@ -53,30 +59,49 @@ export function ProjectCard({ project }: ProjectCardProps) {
       className={`project-card reveal project-card--${project.accent}`}
       aria-labelledby={`project-${project.id}-title`}
     >
+      <div className="project-card__visual reveal-stagger" data-delay="2">
+        {appPath ? (
+          <Link
+            to={appPath}
+            className="project-card__image-link"
+            aria-label={`View ${project.name} case study`}
+          >
+            {image}
+          </Link>
+        ) : projectHref ? (
+          <a
+            href={projectHref}
+            className="project-card__image-link"
+            aria-label={`View ${project.name} case study`}
+          >
+            {image}
+          </a>
+        ) : (
+          image
+        )}
+      </div>
+
       <div className="project-card__copy">
         <div className="project-card__intro reveal-stagger">
-          <p className={`project-card__number project-card__number--${project.accent}`}>
-            {project.number}
-          </p>
-
-          <h3 id={`project-${project.id}-title`} className="project-card__name">
-            {projectHref ? (
+          <h3 id={`project-${project.id}-title`} className="project-card__identity">
+            <span className="project-card__number">{project.number}</span>
+            {appPath ? (
+              <Link to={appPath} className="project-card__title-link">
+                {project.name}
+              </Link>
+            ) : projectHref ? (
               <a href={projectHref} className="project-card__title-link">
                 {project.name}
               </a>
             ) : (
-              project.name
+              <span className="project-card__name">{project.name}</span>
             )}
           </h3>
 
-          <p className={`project-card__statement project-card__statement--${project.accent}`}>
-            {project.statement}
-          </p>
+          <p className="project-card__statement">{project.statement}</p>
         </div>
 
         <div className="project-card__details reveal-stagger">
-          <Divider variant="short" className="project-card__divider" />
-
           <ul className="project-card__tags">
             {project.tags.map((tag) => (
               <li key={tag} className="project-card__tag">
@@ -86,9 +111,9 @@ export function ProjectCard({ project }: ProjectCardProps) {
           </ul>
 
           <div className="project-card__description">
-            {project.description.paragraphs.map((paragraph) =>
-              renderParagraph(paragraph, project.accent),
-            )}
+            {project.description.paragraphs.map((paragraph, index) => (
+              <div key={index}>{renderParagraph(paragraph)}</div>
+            ))}
           </div>
 
           {project.ctaIcon === false ? (
@@ -105,34 +130,6 @@ export function ProjectCard({ project }: ProjectCardProps) {
             </Button>
           )}
         </div>
-      </div>
-
-      <div className="project-card__visual reveal-stagger" data-delay="2">
-        {projectHref ? (
-          <a
-            href={projectHref}
-            className="project-card__image-link"
-            aria-label={`View ${project.name} case study`}
-          >
-            <div className="project-card__image-frame">
-              <img
-                src={project.imageSrc}
-                alt={project.imageAlt}
-                className="project-card__image"
-                loading="lazy"
-              />
-            </div>
-          </a>
-        ) : (
-          <div className="project-card__image-frame">
-            <img
-              src={project.imageSrc}
-              alt={project.imageAlt}
-              className="project-card__image"
-              loading="lazy"
-            />
-          </div>
-        )}
       </div>
     </article>
   );

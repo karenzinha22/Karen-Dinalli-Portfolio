@@ -24,6 +24,11 @@ export function useScrollReveal<T extends HTMLElement>(
       return;
     }
 
+    if (typeof IntersectionObserver === 'undefined') {
+      element.classList.add('is-visible');
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

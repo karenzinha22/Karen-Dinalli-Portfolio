@@ -24,7 +24,7 @@ export function MidOfficePage() {
   return (
     <>
       <Navbar />
-      <main className="midoffice-page page-start">
+      <main id="main-content" className="midoffice-page page-start" tabIndex={-1}>
         <MidOfficeHero />
         <MidOfficeOverview />
         <MidOfficeChallenge />

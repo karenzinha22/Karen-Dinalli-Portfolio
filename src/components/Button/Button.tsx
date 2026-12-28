@@ -1,5 +1,10 @@
 import type { ReactNode } from 'react';
+import { Link } from 'react-router';
 import './Button.css';
+
+function isInternalHref(href: string) {
+  return href.startsWith('/') && !href.startsWith('//');
+}
 
 type ButtonVariant = 'primary' | 'secondary' | 'light';
 type ArrowDirection = 'diagonal' | 'right';
@@ -98,6 +103,15 @@ export function Button(props: ButtonProps) {
 
   if (href) {
     const { target, rel } = props as ButtonAsLink;
+
+    if (isInternalHref(href) && !target) {
+      return (
+        <Link to={href} className={classes}>
+          {content}
+        </Link>
+      );
+    }
+
     return (
       <a href={href} className={classes} target={target} rel={rel}>
         {content}

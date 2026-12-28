@@ -1,10 +1,8 @@
 import { Button } from '../Button/Button';
-import { Divider } from './Divider';
-import { EditorialQuote } from './EditorialQuote';
 import { ProjectCard } from './ProjectCard';
 import { ProjectIntro } from './ProjectIntro';
 import { SelectedWorkHeader } from './SelectedWorkHeader';
-import { editorialQuotes, projects } from './projectsData';
+import { homeProjects } from './projectsData';
 import './Projects.css';
 
 export function ProjectsSection() {
@@ -21,17 +19,8 @@ export function ProjectsSection() {
           <SelectedWorkHeader />
 
           <div className="projects-section__list">
-            {projects.map((project, index) => (
-              <div key={project.id} className="projects-section__group">
-                <ProjectCard project={project} />
-                {index < editorialQuotes.length && (
-                  <>
-                    <Divider variant="full" />
-                    <EditorialQuote>{editorialQuotes[index]}</EditorialQuote>
-                    <Divider variant="full" />
-                  </>
-                )}
-              </div>
+            {homeProjects.map((project) => (
+              <ProjectCard key={project.id} project={project} />
             ))}
 
             <div className="projects-section__footer">

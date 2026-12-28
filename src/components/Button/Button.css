@@ -6,9 +6,9 @@
   padding-inline: var(--button-padding-x);
   border-radius: var(--button-radius);
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: var(--button-font-size);
   font-weight: 500;
-  line-height: 1.65;
+  line-height: var(--text-body-lh);
   white-space: nowrap;
   vertical-align: middle;
   transition:
@@ -23,7 +23,7 @@
 }
 
 .button--primary {
-  padding-block: 4px;
+  padding-block: var(--button-padding-y);
   background-color: var(--color-ink);
   color: var(--color-paper);
   box-shadow: var(--button-shadow);
@@ -68,7 +68,7 @@
 
 /* Primary */
 .button--primary:hover {
-  background-color: var(--color-vermilion);
+  background-color: var(--color-vermilion-text);
   color: var(--color-paper);
 }
 
@@ -91,7 +91,7 @@
 }
 
 .button--secondary:hover {
-  color: var(--color-vermilion);
+  color: var(--color-vermilion-text);
 }
 
 .button--secondary:active {
@@ -125,6 +125,14 @@
   outline: 2px solid var(--color-paper);
   outline-offset: 2px;
   border-radius: var(--button-radius);
+}
+
+@media (max-width: 767px) {
+  .button--secondary,
+  .site-footer__talk {
+    min-height: 44px;
+    padding-block: 10px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
