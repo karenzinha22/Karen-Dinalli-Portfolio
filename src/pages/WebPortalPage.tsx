@@ -28,7 +28,7 @@ export function WebPortalPage() {
   return (
     <>
       <Navbar />
-      <main className="webportal-page page-start">
+      <main id="main-content" className="webportal-page page-start" tabIndex={-1}>
         <WebPortalHero />
         <WebPortalContext />
         <WebPortalProblem />

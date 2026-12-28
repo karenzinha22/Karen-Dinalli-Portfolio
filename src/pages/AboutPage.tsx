@@ -13,7 +13,7 @@ export function AboutPage() {
   return (
     <>
       <Navbar />
-      <main className="about-page page-start">
+      <main id="main-content" className="about-page page-start" tabIndex={-1}>
         <AboutHero />
         <AboutInspirations />
         <AboutQuote />

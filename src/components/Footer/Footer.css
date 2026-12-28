@@ -32,9 +32,9 @@
 
 .site-footer__headline {
   font-family: var(--font-serif);
-  font-size: clamp(2.75rem, 5.5vw, 5.5rem);
+  font-size: var(--text-footer-size);
   font-weight: 400;
-  line-height: 0.95;
+  line-height: var(--text-footer-lh);
   color: var(--color-paper);
   margin: 0;
 }
@@ -61,9 +61,9 @@
 }
 
 .site-footer__copy {
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--color-paper);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-lh);
+  color: var(--color-footer-text);
   margin: 0;
   max-width: 36rem;
 }
@@ -107,8 +107,18 @@
 .site-footer__copyright {
   font-size: 16px;
   line-height: 1.65;
-  color: var(--color-paper);
+  color: var(--color-footer-text);
   margin: 0;
+}
+
+.site-footer .button--light {
+  color: var(--color-footer-text);
+}
+
+.site-footer .button--light:hover,
+.site-footer .button--light:active {
+  color: var(--color-footer-text);
+  opacity: 1;
 }
 
 .site-footer__links-list {
@@ -124,6 +134,14 @@
 
 .site-footer__link {
   min-height: 44px;
+}
+
+/* Resume is the last staggered footer link. Keep it readable while the
+   existing rise and delay still run. */
+.site-footer__links-list > .reveal-stagger:last-child,
+html.js .site-footer__bar.reveal:not(.is-visible) .site-footer__links-list > .reveal-stagger:last-child,
+.site-footer__bar.reveal.is-visible .site-footer__links-list > .reveal-stagger:last-child {
+  opacity: 1;
 }
 
 /* Extended stagger for footer bar links */
@@ -151,9 +169,6 @@
     max-width: none;
   }
 
-  .site-footer__headline {
-    font-size: clamp(2.25rem, 4.2vw, 3.25rem);
-  }
 
   .site-footer__artwork {
     justify-content: flex-end;
@@ -163,21 +178,89 @@
     max-width: min(180px, 100%);
   }
 
-  /* Footer utility links — mobile-style vertical list (avoids awkward wrap) */
+  /* Footer utility links — horizontal row above the copyright */
+  .site-footer__bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: clamp(1rem, 2.5vw, 1.5rem);
+  }
+
   .site-footer__links {
     display: flex;
-    justify-content: center;
-    flex: 1;
+    justify-content: flex-start;
+    order: 1;
+    width: 100%;
     min-width: 0;
   }
 
+  .site-footer__copyright {
+    order: 2;
+  }
+
   .site-footer__links-list {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    justify-content: center;
-    flex-wrap: nowrap;
+    justify-content: flex-start;
+    flex-wrap: wrap;
     width: 100%;
     gap: clamp(0.5rem, 2vw, 1rem);
+  }
+}
+
+/* ── 768px — dedicated closing contact layout ── */
+@media (min-width: 768px) and (max-width: 833px) {
+  .site-footer {
+    padding-block: 48px;
+  }
+
+  .site-footer__cta {
+    grid-template-columns: minmax(0, 497px) 135px;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: start;
+  }
+
+  .site-footer__content {
+    max-width: 497px;
+  }
+
+
+  .site-footer__copy {
+    max-width: 497px;
+  }
+
+  .site-footer__artwork-frame {
+    width: 135px;
+    max-width: 135px;
+    height: 239px;
+    aspect-ratio: 135 / 239;
+  }
+
+  .site-footer__bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .site-footer__links {
+    display: flex;
+    justify-content: center;
+    order: 1;
+    width: 100%;
+  }
+
+  .site-footer__copyright {
+    order: 2;
+    text-align: center;
+  }
+
+  .site-footer__links-list {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 10px;
   }
 }
 
@@ -201,13 +284,6 @@
     order: 2;
   }
 
-  .site-footer__headline {
-    font-size: clamp(2.25rem, 10vw, 2.75rem);
-  }
-
-  .site-footer__copy {
-    font-size: 15px;
-  }
 
   .site-footer__bar {
     flex-direction: column;

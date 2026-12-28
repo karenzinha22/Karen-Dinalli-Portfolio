@@ -99,16 +99,35 @@ export const skillColumns = [
   },
 ] as const;
 
-export const dailyTools = [
-  'FIGMA',
-  'FIGJAM',
-  'CLAUDE',
-  'CLAUDE CODE',
-  'VERCEL',
-  'JIRA',
-  'CURSOR',
-  'AMPLITUDE',
-  'MIRO',
-  'LOVABLE',
-  'GITHUB',
-] as const;
+export const dailyToolRows = {
+  desktop: [
+    [
+      'FIGMA',
+      'FIGJAM',
+      'CLAUDE',
+      'CLAUDE CODE',
+      'CURSOR',
+      'AMPLITUDE',
+      'MIRO',
+      'LOVABLE',
+      'GITHUB',
+      'TEAMS',
+    ],
+    ['DATADOG', 'CHATGPT', 'CONFLUENCE', 'JIRA'],
+  ],
+  tablet: [
+    ['FIGMA', 'FIGJAM', 'CLAUDE', 'CLAUDE CODE', 'CURSOR', 'AMPLITUDE', 'MIRO'],
+    ['CONFLUENCE', 'TEAMS', 'DATADOG', 'CHATGPT', 'LOVABLE', 'GITHUB', 'JIRA'],
+  ],
+  narrowTablet: [
+    ['FIGMA', 'FIGJAM', 'CLAUDE', 'CLAUDE CODE', 'CURSOR', 'AMPLITUDE'],
+    ['MIRO', 'CONFLUENCE', 'TEAMS', 'DATADOG', 'CHATGPT', 'LOVABLE'],
+    ['GITHUB', 'JIRA'],
+  ],
+  mobile: [
+    ['FIGMA', 'FIGJAM', 'CLAUDE', 'CLAUDE CODE'],
+    ['CURSOR', 'AMPLITUDE', 'MIRO', 'TEAMS'],
+    ['CONFLUENCE', 'DATADOG', 'CHATGPT'],
+    ['LOVABLE', 'GITHUB', 'JIRA'],
+  ],
+} as const;

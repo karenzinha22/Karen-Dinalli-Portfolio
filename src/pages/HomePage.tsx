@@ -8,7 +8,7 @@ export function HomePage() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <ProjectsSection />
         <AboutSection />

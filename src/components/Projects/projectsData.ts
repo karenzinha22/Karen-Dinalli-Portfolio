@@ -22,21 +22,13 @@ export const projects: Project[] = [
     id: 'webportal',
     number: '02',
     name: 'WEBPORTAL',
-    statement:
-      "When everything is connected, finding your way shouldn't be complicated.",
+    statement: "When everything connects, finding your way shouldn't be hard.",
     accent: 'vermilion',
     tags: ['Product strategy', 'IA', 'Product design'],
     description: {
       paragraphs: [
-        'Web Portal is a strategic redesign of Ohpen’s client portal, turning a legacy interface into a fast, modern, and scalable experience.',
-        [
-          { text: 'Built on the same cloud-native architecture as the core platform, it is designed to ' },
-          {
-            text: 'make the experience more responsive and enable faster design iteration',
-            highlight: true,
-          },
-          { text: ', and to address top client pain points.' },
-        ],
+        "Reimagining the client experience through the transformation of Ohpen's legacy Web Portal.",
+        'I worked on evolving an outdated interface into a modern, scalable platform, addressing usability challenges and creating a stronger foundation for future product development.',
       ],
     },
     ctaLabel: 'VIEW CASE STUDY',
@@ -50,20 +42,10 @@ export const projects: Project[] = [
     name: 'MIDOFFICE',
     statement: 'Making a legacy mortgage platform feel less complicated.',
     accent: 'ochre',
-    tags: ['Product design', 'UX research', 'Re-design'],
+    tags: ['Feature improvement', 'AI', 'Product design'],
     description: {
       paragraphs: [
-        'Redesigning the MidOffice Portal, a key platform supporting mortgage origination and contract variations.',
-        [
-          { text: 'The new experience was designed to ' },
-          {
-            text: 'streamline application processing and reduce errors',
-            highlight: true,
-          },
-          {
-            text: ', and to make underwriting workflows faster and more intuitive.',
-          },
-        ],
+        'When underwriters got lost in fragmented workflows, unnecessary steps and hard-to-find information, I took on the challenge of redesigning the legacy MidOffice platform to make everyday mortgage operations simpler and more intuitive.',
       ],
     },
     ctaLabel: 'VIEW CASE STUDY',
@@ -77,17 +59,10 @@ export const projects: Project[] = [
     name: 'CREDIT MANAGER',
     statement: 'Making the next step easier to see.',
     accent: 'dust',
-    tags: ['Product design', 'UX research', 'New platform'],
+    tags: ['UX research', 'Product design', 'UI design'],
     description: {
       paragraphs: [
-        [
-          { text: 'Designed Credit Manager 2.0 from scratch to ' },
-          {
-            text: 'support higher recovery rates and more efficient case handling',
-            highlight: true,
-          },
-          { text: ', and to help customers stay on track with repayments.' },
-        ],
+        'Designed Credit Manager 2.0 from scratch to support higher recovery rates and more efficient case handling, and to help customers stay on track with repayments.',
       ],
     },
     ctaLabel: 'COMING SOON!',
@@ -96,6 +71,10 @@ export const projects: Project[] = [
     imageAlt: 'Credit Manager interface mockup with editorial year graphic',
   },
 ];
+
+export const homeProjects = projects.filter(
+  (project) => project.id !== 'credit-manager',
+);
 
 export const editorialQuotes = [
   'Good design earns trust: better questions, not perfect answers.',
