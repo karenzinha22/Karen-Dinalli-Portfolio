@@ -6,6 +6,7 @@ import { cvHref, experience, linkedInHref } from './aboutPageData';
 export function AboutExperience() {
   const contentRef = useScrollReveal<HTMLDivElement>();
   const listRef = useScrollReveal<HTMLDivElement>();
+  const actionsRef = useScrollReveal<HTMLDivElement>();
 
   return (
     <section className="about-work" aria-labelledby="about-work-heading">
@@ -25,27 +26,6 @@ export function AboutExperience() {
             Currently designing B2B fintech experiences at Ohpen, across mortgages,
             lending, investments, savings and pensions.
           </p>
-
-          <div className="about-work__actions reveal-stagger" data-delay="4">
-            <Button
-              variant="primary"
-              href={cvHref}
-              icon={false}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              VIEW CV
-            </Button>
-            <Button
-              variant="secondary"
-              href={linkedInHref}
-              arrowDirection="right"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              VISIT MY LINKEDIN
-            </Button>
-          </div>
         </div>
 
         <div ref={listRef} className="about-work__timeline reveal">
@@ -61,6 +41,27 @@ export function AboutExperience() {
               </li>
             ))}
           </ol>
+        </div>
+
+        <div ref={actionsRef} className="about-work__actions reveal">
+          <Button
+            variant="primary"
+            href={cvHref}
+            icon={false}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            VIEW CV
+          </Button>
+          <Button
+            variant="secondary"
+            href={linkedInHref}
+            arrowDirection="right"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            VISIT MY LINKEDIN
+          </Button>
         </div>
         </div>
       </div>

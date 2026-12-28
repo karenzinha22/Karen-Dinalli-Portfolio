@@ -293,15 +293,21 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
 .about-work__inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(2rem, 6vw, 5rem);
+  grid-template-areas:
+    "content timeline"
+    "actions timeline";
+  column-gap: clamp(2rem, 6vw, 5rem);
+  row-gap: 32px;
   align-items: start;
 }
 
 .about-work__timeline {
+  grid-area: timeline;
   padding-top: 0;
 }
 
 .about-work__content {
+  grid-area: content;
   display: flex;
   flex-direction: column;
   gap: clamp(1.25rem, 2.5vh, 1.75rem);
@@ -309,10 +315,12 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
 }
 
 .about-work__actions {
+  grid-area: actions;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 24px;
+  max-width: 32rem;
 }
 
 .about-work__list {
@@ -866,12 +874,17 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
 
   .about-work__inner {
     grid-template-columns: minmax(0, 320fr) minmax(0, 338fr);
-    gap: 48px;
+    column-gap: 48px;
+    row-gap: 32px;
     align-items: center;
   }
 
   .about-work__content {
     gap: 24px;
+    max-width: none;
+  }
+
+  .about-work__actions {
     max-width: none;
   }
 
@@ -1133,7 +1146,8 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
 
   .about-work__inner {
     grid-template-columns: 320px 288px;
-    gap: 32px;
+    column-gap: 32px;
+    row-gap: 32px;
     align-items: center;
   }
 
@@ -1241,10 +1255,19 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
 
   .about-hero__inner,
   .about-inspire__inner,
-  .about-work__inner,
   .about-skills__top,
   .about-think__layout {
     grid-template-columns: 1fr;
+  }
+
+  .about-work__inner {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "timeline"
+      "actions";
+    column-gap: 0;
+    row-gap: 0;
   }
 
   .about-think__principles,
@@ -1369,9 +1392,12 @@ html.js .about-page .reveal:not(.is-visible) .reveal-stagger {
     flex-wrap: wrap;
     justify-content: center;
     width: 100%;
+    max-width: none;
+    margin-top: 24px;
   }
 
   .about-work__timeline {
+    margin-top: clamp(2rem, 6vw, 5rem);
     padding-top: clamp(1.5rem, 4vh, 2rem);
     width: 100%;
     max-width: 26rem;

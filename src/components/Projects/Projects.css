@@ -256,7 +256,7 @@
 .project-card__coming-soon {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   line-height: 1.65;
   color: var(--color-ink);
@@ -437,6 +437,10 @@ html.js .reveal:not(.is-visible) .reveal-stagger {
     align-self: flex-start;
     justify-content: flex-start;
     min-height: 44px;
+  }
+
+  .project-card__coming-soon {
+    font-size: 14px;
   }
 
   .projects-section__footer {
