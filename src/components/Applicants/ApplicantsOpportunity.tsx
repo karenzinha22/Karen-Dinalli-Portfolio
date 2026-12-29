@@ -23,7 +23,7 @@ export function ApplicantsOpportunity() {
     <section className="ap-section" aria-labelledby="applicants-opportunity-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">4.0 · DEFINING THE OPPORTUNITY</p>
+          <p className="ap-kicker">5.0 · DEFINING THE OPPORTUNITY</p>
           <h2 id="applicants-opportunity-heading" className="ap-title ap-title--compact">
             From showing information to guiding action
           </h2>

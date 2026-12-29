@@ -45,7 +45,7 @@ export function ApplicantsImpact() {
     <section className="ap-section" aria-labelledby="applicants-impact-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">8.0 · EXPECTED IMPACT AND NEXT STEPS</p>
+          <p className="ap-kicker">9.0 · EXPECTED IMPACT AND NEXT STEPS</p>
           <h2 id="applicants-impact-heading" className="ap-title ap-title--compact">
             A clearer journey, with less guesswork
           </h2>

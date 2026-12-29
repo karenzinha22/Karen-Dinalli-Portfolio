@@ -6,7 +6,7 @@ export function ApplicantsApproaches() {
     <section className="ap-section" aria-labelledby="applicants-approaches-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">5.0 · EXPLORING DIFFERENT APPROACHES</p>
+          <p className="ap-kicker">6.0 · EXPLORING DIFFERENT APPROACHES</p>
           <h2 id="applicants-approaches-heading" className="ap-title ap-title--compact">
             Balancing clarity and complexity
           </h2>
@@ -72,11 +72,21 @@ export function ApplicantsApproaches() {
 
         <div className="ap-why">
           <h3>Why Option 1?</h3>
-          <p>
-            It fixed the immediate usability problem while keeping existing pages and
-            components. A focused change that fits current constraints and sets a foundation
-            for what&apos;s next. The team agreed the direction.
-          </p>
+          <div className="ap-why__copy">
+            <p>
+              We chose to improve the existing layout rather than introduce a completely new
+              structure. This helped minimise disruption for existing users while improving
+              how the platform communicated information.
+            </p>
+            <p>
+              Broker Portal was built in Angular, while our design system was based on React.
+              With a React migration planned for the following year, we decided to focus on
+              improvements that were less costly to implement for now. The trade-off was
+              keeping some limitations of the existing structure rather than investing in a
+              larger redesign that would likely need to be revisited after the migration. The
+              team agreed on this direction.
+            </p>
+          </div>
         </div>
       </div>
     </section>

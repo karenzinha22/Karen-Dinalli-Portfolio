@@ -83,20 +83,23 @@ export function ProjectCard({ project }: ProjectCardProps) {
 
       <div className="project-card__copy">
         <div className="project-card__intro reveal-stagger">
-          <h3 id={`project-${project.id}-title`} className="project-card__identity">
-            <span className="project-card__number">{project.number}</span>
-            {appPath ? (
-              <Link to={appPath} className="project-card__title-link">
-                {project.name}
-              </Link>
-            ) : projectHref ? (
-              <a href={projectHref} className="project-card__title-link">
-                {project.name}
-              </a>
-            ) : (
-              <span className="project-card__name">{project.name}</span>
-            )}
-          </h3>
+          <div className="project-card__heading">
+            <p className="project-card__meta">{project.metadata}</p>
+            <h3 id={`project-${project.id}-title`} className="project-card__identity">
+              <span className="project-card__number">{project.number}</span>
+              {appPath ? (
+                <Link to={appPath} className="project-card__title-link">
+                  {project.name}
+                </Link>
+              ) : projectHref ? (
+                <a href={projectHref} className="project-card__title-link">
+                  {project.name}
+                </a>
+              ) : (
+                <span className="project-card__name">{project.name}</span>
+              )}
+            </h3>
+          </div>
 
           <p className="project-card__statement">{project.statement}</p>
         </div>

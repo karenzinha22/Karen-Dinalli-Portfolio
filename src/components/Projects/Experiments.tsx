@@ -49,9 +49,14 @@ export function Experiments() {
                 </div>
                 <div className="experiment-card__body">
                   <div className="experiment-card__text">
-                    <div className="experiment-card__meta">
-                      <p className="experiment-card__name">{item.name}</p>
-                      <p className="experiment-card__year">{item.year}</p>
+                    <div className="experiment-card__heading">
+                      {item.metadata ? (
+                        <p className="experiment-card__meta-line">{item.metadata}</p>
+                      ) : null}
+                      <div className="experiment-card__meta">
+                        <p className="experiment-card__name">{item.name}</p>
+                        <p className="experiment-card__year">{item.year}</p>
+                      </div>
                     </div>
                     <h3 className="experiment-card__title">{item.title}</h3>
                     <p className="experiment-card__copy">{item.body}</p>

@@ -13,6 +13,7 @@ export type Project = {
   id: string;
   number: string;
   name: string;
+  metadata: string;
   statement: string;
   accent: ProjectAccent;
   tags: string[];

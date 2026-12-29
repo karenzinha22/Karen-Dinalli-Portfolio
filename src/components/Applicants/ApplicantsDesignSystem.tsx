@@ -28,7 +28,7 @@ export function ApplicantsDesignSystem() {
     <section className="ap-section" aria-labelledby="applicants-system-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">7.0 DESIGN SYSTEM</p>
+          <p className="ap-kicker">8.0 DESIGN SYSTEM</p>
           <h2 id="applicants-system-heading" className="ap-title ap-title--compact">
             Built for consistency across pages, clean handoff, and future iteration.
           </h2>

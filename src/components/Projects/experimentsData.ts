@@ -1,6 +1,7 @@
 export type Experiment = {
   id: string;
   name: string;
+  metadata?: string;
   year: string;
   title: string;
   body: string;
@@ -23,6 +24,7 @@ export const experiments: Experiment[] = [
   {
     id: 'mywave',
     name: 'MYWAVE',
+    metadata: 'FINAL PROJECT · UX/UI DESIGNER',
     year: '2021',
     title: 'Turning tides into experiences.',
     body: 'A surf app made by surfers, for surfers, connecting user needs with tide, forecast and community.',
@@ -33,6 +35,7 @@ export const experiments: Experiment[] = [
   {
     id: 'marbefit',
     name: 'MARBEFIT',
+    metadata: 'MARBEFIT · UX/UI DESIGNER',
     year: '2021',
     title: 'A product that helps users actually follow their fitness plan.',
     body: 'Habit-building through intelligent nudges, progress visualisation and accountability.',

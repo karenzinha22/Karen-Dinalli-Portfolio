@@ -78,7 +78,7 @@ export function ApplicantsEvidence() {
     <section className="ap-band ap-band--paper ap-band--deep" aria-labelledby="applicants-evidence-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">3.0 · FROM OBSERVATION TO EVIDENCE</p>
+          <p className="ap-kicker">4.0 · FROM OBSERVATION TO EVIDENCE</p>
           <h2 id="applicants-evidence-heading" className="ap-title">
             Turning client feedback into measurable behaviour
           </h2>
@@ -226,10 +226,20 @@ export function ApplicantsEvidence() {
           </figcaption>
         </figure>
 
-        <p className="ap-close-line">
-          Together, these findings took me beyond the initial client complaint to the
-          experience problem that needed solving.
-        </p>
+        <div className="ap-evidence-ongoing">
+          <h3 className="ap-evidence__subhead">Turning analytics into ongoing insights</h3>
+          <p className="ap-lede ap-lede--follow">
+            I connected Claude to DataDog to analyse the custom dashboards and widgets I had
+            created. Every week, Claude generated a report covering key metrics such as
+            multiple-applicant cases, DIP errors and completions, average flow duration,
+            drop-off points and time spent in multiple-applicant journeys.
+          </p>
+          <p className="ap-lede ap-lede--follow">
+            The reports were automatically added to a shared Confluence page, where I reviewed
+            the findings with the Product Manager to identify friction points and improvement
+            opportunities.
+          </p>
+        </div>
       </div>
     </section>
   );

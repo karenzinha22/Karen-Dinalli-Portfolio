@@ -88,12 +88,19 @@
 }
 
 .hero__description {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
   font-size: var(--text-support-size);
   line-height: var(--text-body-lh);
   color: var(--color-ink-400);
   margin: 0;
   padding-top: clamp(8px, 1.5vh, 16px);
   max-width: 36rem;
+}
+
+.hero__description p {
+  margin: 0;
 }
 
 .hero__actions {

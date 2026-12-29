@@ -3,6 +3,7 @@ import { Footer } from '../components/Footer/Footer';
 import { ApplicantsHero } from '../components/Applicants/ApplicantsHero';
 import { ApplicantsProduct } from '../components/Applicants/ApplicantsProduct';
 import { ApplicantsProblem } from '../components/Applicants/ApplicantsProblem';
+import { ApplicantsRole } from '../components/Applicants/ApplicantsRole';
 import { ApplicantsEvidence } from '../components/Applicants/ApplicantsEvidence';
 import { ApplicantsOpportunity } from '../components/Applicants/ApplicantsOpportunity';
 import { ApplicantsApproaches } from '../components/Applicants/ApplicantsApproaches';
@@ -20,6 +21,7 @@ export function ApplicantsPage() {
         <ApplicantsHero />
         <ApplicantsProduct />
         <ApplicantsProblem />
+        <ApplicantsRole />
         <ApplicantsEvidence />
         <ApplicantsOpportunity />
         <ApplicantsApproaches />

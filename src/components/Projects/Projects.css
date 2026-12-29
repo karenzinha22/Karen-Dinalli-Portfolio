@@ -147,6 +147,27 @@
   gap: 16px;
 }
 
+.project-card__heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.project-card__meta {
+  margin: 0;
+  max-width: 100%;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  color: #6c6861;
+  white-space: nowrap;
+}
+
 .project-card__details {
   gap: 24px;
 }

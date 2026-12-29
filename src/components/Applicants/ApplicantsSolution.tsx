@@ -52,7 +52,7 @@ export function ApplicantsSolution() {
     <section className="ap-band ap-band--deep" aria-labelledby="applicants-solution-heading">
       <div className="ap-column ap-stack">
         <div>
-          <p className="ap-kicker">6.0 · DESIGNING THE SOLUTION</p>
+          <p className="ap-kicker">7.0 · DESIGNING THE SOLUTION</p>
           <h2 id="applicants-solution-heading" className="ap-title ap-title--compact">
             Connecting the applicant, the missing info and the next action
           </h2>

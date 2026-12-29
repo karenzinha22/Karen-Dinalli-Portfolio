@@ -746,17 +746,42 @@
   padding: 24px 20px;
 }
 
-.ap-close-line {
-  width: 100%;
-  max-width: none;
-  margin: 32px 0 0;
-  padding: 12px 0;
-  border-top: 1px solid var(--ap-stone);
-  border-bottom: 1px solid var(--ap-stone);
-  text-align: center;
-  font-family: var(--font-serif);
-  font-size: 24px;
-  line-height: 1.32;
+.ap-role {
+  text-align: left;
+}
+
+.ap-role .ap-kicker {
+  margin-bottom: 24px;
+}
+
+.ap-role__heading {
+  max-width: 822px;
+}
+
+.ap-role .ap-lede {
+  margin-top: 16px;
+}
+
+.ap-role .ap-lede.ap-lede--follow {
+  margin-top: 20px;
+}
+
+.ap-evidence-ongoing {
+  padding-top: 8px;
+}
+
+.ap-evidence-ongoing .ap-evidence__subhead {
+  margin: 0;
+  max-width: 822px;
+}
+
+.ap-evidence-ongoing .ap-lede {
+  margin-top: 16px;
+}
+
+.ap-evidence-ongoing .ap-lede.ap-lede--follow + .ap-lede,
+.ap-evidence-ongoing .ap-lede + .ap-lede {
+  margin-top: 20px;
 }
 
 .ap-hmw {
@@ -878,7 +903,7 @@
 
 .ap-why {
   display: grid;
-  gap: 12px;
+  gap: 16px;
   padding: 24px;
   border-radius: 16px;
   background: var(--color-ink);
@@ -890,6 +915,13 @@
   font-size: 22px;
   font-weight: 600;
   line-height: 1.15;
+}
+
+.ap-why__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
 }
 
 .ap-why p {
@@ -1171,6 +1203,35 @@
     justify-content: center;
     transform: rotate(90deg);
   }
+
+  .ap-why {
+    gap: 12px;
+    padding: 20px;
+  }
+
+  .ap-why__copy {
+    gap: 12px;
+  }
+
+  .ap-role .ap-lede {
+    margin-top: 12px;
+  }
+
+  .ap-role .ap-lede.ap-lede--follow {
+    margin-top: 16px;
+  }
+
+  .ap-evidence-ongoing {
+    padding-top: 4px;
+  }
+
+  .ap-evidence-ongoing .ap-lede {
+    margin-top: 12px;
+  }
+
+  .ap-evidence-ongoing .ap-lede + .ap-lede {
+    margin-top: 16px;
+  }
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
@@ -1187,6 +1248,15 @@
 
   .ap-steps {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ap-why {
+    gap: 16px;
+    padding: 28px 32px;
+  }
+
+  .ap-why__copy {
+    gap: 16px;
   }
 }
 
@@ -1210,6 +1280,7 @@
 
   [aria-labelledby="applicants-product-heading"] .ap-stack,
   [aria-labelledby="applicants-problem-heading"] .ap-stack,
+  [aria-labelledby="applicants-role-heading"] .ap-stack,
   [aria-labelledby="applicants-evidence-heading"] .ap-stack,
   [aria-labelledby="applicants-opportunity-heading"] .ap-stack,
   [aria-labelledby="applicants-approaches-heading"] .ap-stack,
@@ -1238,6 +1309,35 @@
     gap: 24px;
     margin-bottom: 56px;
     font-size: 18px;
+  }
+
+  .ap-role .ap-kicker {
+    margin-bottom: 56px;
+  }
+
+  .ap-role .ap-lede {
+    margin-top: 24px;
+  }
+
+  .ap-role .ap-lede.ap-lede--follow {
+    margin-top: 28px;
+  }
+
+  [aria-labelledby="applicants-role-heading"] .ap-stack {
+    gap: 56px;
+  }
+
+  .ap-evidence-ongoing {
+    padding-top: 16px;
+  }
+
+  .ap-evidence-ongoing .ap-lede {
+    margin-top: 20px;
+    font-size: 18px;
+  }
+
+  .ap-evidence-ongoing .ap-lede + .ap-lede {
+    margin-top: 24px;
   }
 
   .ap-title,
@@ -1432,11 +1532,6 @@
     font-size: 22px;
   }
 
-  .ap-close-line {
-    padding: 27px max(0px, calc((100% - 814px) / 2));
-    font-size: 32px;
-  }
-
   .ap-hmw p {
     font-size: 32px;
   }
@@ -1457,11 +1552,12 @@
 
   .ap-why {
     align-items: center;
-    padding: 32px 36px;
+    column-gap: 48px;
+    padding: 40px 48px;
   }
 
-  .ap-why h3 {
-    font-size: 28px;
+  .ap-why__copy {
+    gap: 20px;
   }
 
   .ap-solution {

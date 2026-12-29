@@ -21,10 +21,18 @@ export function Hero() {
                 </h1>
               </div>
 
-              <p className="hero__description animate-fade-up" data-delay="3">
-                I design digital products that make complex things feel clear, useful
-                and human.
-              </p>
+              <div className="hero__description animate-fade-up" data-delay="3">
+                <p>
+                  I design digital products that make complex things feel clear, useful
+                  and human.
+                </p>
+                <p>
+                  I'm a Product Designer working across B2B SaaS and fintech, with a
+                  background in visual design. I enjoy exploring complex problems,
+                  challenging assumptions and finding clarity in the messy parts of
+                  product design.
+                </p>
+              </div>
 
               <div className="hero__actions animate-fade-up" data-delay="4">
                 <Button variant="primary" href="/projects" icon={false}>
