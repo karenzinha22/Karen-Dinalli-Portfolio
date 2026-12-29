@@ -15,24 +15,10 @@ export const assets = {
   meeting: '/images/case-studies/webportal/meeting.png',
   option1: '/images/case-studies/webportal/option-1.png',
   option2: '/images/case-studies/webportal/option-2.png',
-  problemScreens: [
-    {
-      src: '/images/case-studies/webportal/webportal-1.png',
-      alt: 'Legacy Web Portal dashboard with pending activities, activity summary, and workload widgets',
-    },
-    {
-      src: '/images/case-studies/webportal/webportal-2.png',
-      alt: 'Legacy Web Portal search menu listing contact and account lookup options',
-    },
-    {
-      src: '/images/case-studies/webportal/webportal-3.png',
-      alt: 'Legacy Web Portal client menu expanded over the dashboard',
-    },
-    {
-      src: '/images/case-studies/webportal/webportal-4.png',
-      alt: 'Legacy Web Portal external reference search results in a dense table',
-    },
-  ],
+  problemVideo: '/images/case-studies/webportal/client-search-before.mp4',
+  problemVideoPoster: '/images/case-studies/webportal/client-search-before-poster.jpg',
+  designVideo: '/images/case-studies/webportal/client-search-%20after.mp4',
+  designVideoPoster: '/images/case-studies/webportal/client-search-after-poster.jpg',
   searchScreens: [
     { src: '/images/case-studies/webportal/iteration-01-dashboard.png', title: 'Dashboard' },
     { src: '/images/case-studies/webportal/iteration-02-search.png', title: 'Search' },

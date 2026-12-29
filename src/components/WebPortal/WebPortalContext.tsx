@@ -1,5 +1,5 @@
 import { H, Label } from './WebPortalPrimitives';
-import { assets } from './webportalAssets';
+import { WebPortalProblemVideo } from './WebPortalProblemVideo';
 
 export function WebPortalContext() {
   return (
@@ -87,17 +87,7 @@ export function WebPortalProblem() {
           vision, affecting usability and the trust we wanted to build with clients.
         </p>
 
-        <ul
-          className="wp-gallery wp-gallery--compact"
-          aria-label="Legacy Web Portal screens"
-          tabIndex={0}
-        >
-          {assets.problemScreens.map((screen) => (
-            <li key={screen.src} className="wp-gallery__card">
-              <img src={screen.src} alt={screen.alt} width={1920} height={963} />
-            </li>
-          ))}
-        </ul>
+        <WebPortalProblemVideo />
       </div>
     </section>
   );

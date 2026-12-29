@@ -1,3 +1,4 @@
+import { WebPortalCaseVideo } from './WebPortalCaseVideo';
 import { Label } from './WebPortalPrimitives';
 import { WebPortalLightbox } from './WebPortalLightbox';
 import { assets } from './webportalAssets';
@@ -285,6 +286,19 @@ export function WebPortalDesign() {
           </ul>
         </article>
         <WebPortalGallery label="Search experience screens" screens={assets.searchScreens} />
+
+        <div className="wp-design-search">
+          <h2 className="wp-h2">A clearer way to find clients</h2>
+          <p className="wp-body">
+            Discover how the redesigned search experience makes finding clients faster, simpler
+            and more intuitive.
+          </p>
+          <WebPortalCaseVideo
+            src={assets.designVideo}
+            poster={assets.designVideoPoster}
+            label="Client search in the new platform: from the dashboard the user opens Clients, types Ma, sees 8 matching clients with the match highlighted, and expands Emma Johnson to see her accounts."
+          />
+        </div>
       </div>
     </section>
   );

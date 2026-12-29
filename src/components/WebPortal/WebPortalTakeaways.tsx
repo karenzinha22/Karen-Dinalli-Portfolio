@@ -86,11 +86,6 @@ export function WebPortalInProgress() {
               confidentiality requirements, but the process and outcomes accurately represent the
               work completed.
             </li>
-            <li>
-              Patricia was one of the Product Designers on this project, and her contribution was
-              highly valuable throughout the design process. The work was developed collaboratively
-              as part of a multidisciplinary team, with shared ownership of outcomes and decisions.
-            </li>
           </ol>
         </aside>
       </div>

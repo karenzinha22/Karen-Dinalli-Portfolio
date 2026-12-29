@@ -747,6 +747,10 @@
   padding-block: clamp(3rem, 8vh, 5rem);
 }
 
+.webportal-page .wp-end {
+  padding-block: clamp(calc(3rem + 9px), calc(8vh + 9px), calc(5rem + 9px));
+}
+
 .wp-end h2 {
   font-family: var(--font-serif);
   font-size: clamp(1.75rem, 3vw, 2.25rem);
@@ -807,8 +811,8 @@
 }
 
 .webportal-page .wp-gallery__card {
-  flex: 0 0 min(650px, calc(100% - 4.5rem));
-  width: min(650px, calc(100% - 4.5rem));
+  flex: 0 0 min(480px, calc(100% - 4.5rem));
+  width: min(480px, calc(100% - 4.5rem));
   box-sizing: border-box;
   margin: 0;
   padding: 16px;
@@ -824,16 +828,40 @@
   object-fit: contain;
 }
 
-.webportal-page .wp-gallery--compact {
-  max-width: min(760px, 100%);
-  margin-top: 1.75rem;
-  margin-inline: auto;
+.wp-design-search {
+  margin-top: clamp(2.5rem, 6vh, 3.5rem);
 }
 
-.webportal-page .wp-gallery--compact .wp-gallery__card {
-  flex: 0 0 min(520px, calc(100% - 3.75rem));
-  width: min(520px, calc(100% - 3.75rem));
+.wp-design-search .wp-h2,
+.wp-design-search .wp-body {
+  text-align: left;
+}
+
+.wp-problem-video {
+  max-width: min(760px, 100%);
+  margin: 1.75rem auto 0;
+}
+
+.wp-problem-video .wp-caption {
+  text-align: center;
+}
+
+.wp-problem-video__frame {
   padding: 12px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 0 rgba(32, 32, 30, 0.04);
+}
+
+.wp-problem-video video,
+.wp-problem-video img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  object-fit: contain;
+  background: #f4f4f2;
+  border-radius: 8px;
 }
 
 @media (max-width: 1024px) {
@@ -912,19 +940,11 @@
   }
 
   .webportal-page .wp-gallery__card {
-    flex: 0 0 min(85vw, calc(100% - 3.5rem));
-    width: min(85vw, calc(100% - 3.5rem));
+    flex: 0 0 min(72vw, calc(100% - 3.5rem));
+    width: min(72vw, calc(100% - 3.5rem));
   }
 
-  .webportal-page .wp-gallery--compact {
-    max-width: none;
-    margin-inline: 0;
-    margin-right: calc(var(--page-padding-min) * -1);
-  }
-
-  .webportal-page .wp-gallery--compact .wp-gallery__card {
-    flex: 0 0 min(68vw, calc(100% - 4.5rem));
-    width: min(68vw, calc(100% - 4.5rem));
+  .wp-problem-video__frame {
     padding: 10px;
   }
 
