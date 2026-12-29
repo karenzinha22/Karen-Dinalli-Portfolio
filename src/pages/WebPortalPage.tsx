@@ -7,10 +7,8 @@ import {
   WebPortalScope,
 } from '../components/WebPortal/WebPortalContext';
 import { WebPortalNavigation } from '../components/WebPortal/WebPortalNavigation';
-import {
-  WebPortalResearch,
-  WebPortalRole,
-} from '../components/WebPortal/WebPortalResearch';
+import { WebPortalResearch } from '../components/WebPortal/WebPortalResearch';
+import { WebPortalRole } from '../components/WebPortal/WebPortalRole';
 import {
   WebPortalAudit,
   WebPortalDesign,
@@ -33,8 +31,8 @@ export function WebPortalPage() {
         <WebPortalContext />
         <WebPortalProblem />
         <WebPortalScope />
-        <WebPortalResearch />
         <WebPortalRole />
+        <WebPortalResearch />
         <WebPortalProcess />
         <WebPortalNavigation />
         <WebPortalAudit />

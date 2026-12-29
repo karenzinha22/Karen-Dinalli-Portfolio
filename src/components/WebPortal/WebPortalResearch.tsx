@@ -6,7 +6,7 @@ export function WebPortalResearch() {
     <>
     <section className="wp-section" aria-labelledby="wp-research-heading">
       <div className="page-container">
-        <Label>4.0 · RESEARCH & DISCOVERY</Label>
+        <Label>5.0 · RESEARCH & DISCOVERY</Label>
         <div className="wp-split">
           <div>
             <h2 id="wp-research-heading" className="wp-h2">
@@ -148,52 +148,5 @@ export function WebPortalResearch() {
       </div>
     </section>
     </>
-  );
-}
-
-const desktopRoleItems = [
-  'UX research to uncover key pain points and guide priorities',
-  'Scaled the design system for consistency and faster delivery',
-  'Improved accessibility with WCAG-aligned practices',
-  'Aligned UX/UI, engineering, and product for smoother collaboration',
-  'Drove decisions through workshops and demos',
-];
-
-export function WebPortalRole() {
-  return (
-    <section className="wp-section" aria-labelledby="wp-role-heading">
-      <div className="page-container">
-        <Label>MY ROLE & APPROACH</Label>
-        <div className="wp-split">
-          <div>
-            <h2 id="wp-role-heading" className="wp-h2">
-              Driving structure, clarity, and scalability
-            </h2>
-            <p className="wp-body">
-              We were brought in to evaluate the current experience and identify opportunities to
-              transform the Web Portal into a <H>modern, user-centered product</H> aligned with
-              Ohpen's brand and future vision.
-            </p>
-            <p className="wp-body">
-              My role focused on bridging the gap between business goals, technical constraints,
-              and user needs —{' '}
-              <H>
-                analyzing existing user flows, identifying friction points, and reframing
-                challenges from a UX/UI perspective
-              </H>{' '}
-              to uncover meaningful design opportunities.
-            </p>
-          </div>
-          <ul className="wp-role-list">
-            {desktopRoleItems.map((item) => (
-              <li key={item}>
-                <span className="wp-dot" aria-hidden="true" />
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </section>
   );
 }

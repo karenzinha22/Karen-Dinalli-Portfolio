@@ -5,10 +5,7 @@ export function WebPortalTakeaways() {
   return (
     <section className="wp-section" aria-labelledby="wp-takeaways-heading">
       <div className="page-container">
-        <Label id="wp-takeaways-heading">
-          <span className="wp-d-inline">TAKEAWAYS</span>
-          <span className="wp-m-inline">9.0 · TAKEAWAYS</span>
-        </Label>
+        <Label id="wp-takeaways-heading">11.0 · TAKEAWAYS</Label>
         <div className="wp-stack">
           <article className="wp-card wp-takeaway">
             <h3>MVP SCOPE & PRODUCT DIRECTION</h3>

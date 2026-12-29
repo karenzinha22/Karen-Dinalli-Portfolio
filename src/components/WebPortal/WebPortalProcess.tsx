@@ -1,4 +1,4 @@
-import { H, Label } from './WebPortalPrimitives';
+import { Label } from './WebPortalPrimitives';
 import { WebPortalLightbox } from './WebPortalLightbox';
 import { assets } from './webportalAssets';
 
@@ -25,7 +25,7 @@ export function WebPortalProcess() {
   return (
     <section className="wp-section" aria-labelledby="wp-process-heading">
       <div className="page-container">
-        <Label>5.0 · DESIGN PROCESS</Label>
+        <Label>6.0 · ROADMAP</Label>
         <h2 id="wp-process-heading" className="wp-h2">
           Vision & Hypothesis
         </h2>
@@ -50,10 +50,9 @@ export function WebPortalAudit() {
   return (
     <section className="wp-section" aria-labelledby="wp-audit-heading">
       <div className="page-container">
+        <Label>8.0 · AUDIT PART 2</Label>
         <div className="wp-split">
           <div>
-            <p className="wp-kicker wp-d">6.1 · PART 2 OF THE AUDIT</p>
-            <p className="wp-kicker wp-m">6.1 · PART 2 OF THE AUDIT</p>
             <h2 id="wp-audit-heading" className="wp-h2">UX audit of the platform</h2>
             <p className="wp-body">
               Alongside the navigation audit, user research, and card sorting, I also conducted an ongoing UX audit of the platform.
@@ -79,8 +78,7 @@ export function WebPortalAudit() {
 
         <div className="wp-split" style={{ marginTop: 'clamp(2.5rem, 6vh, 4rem)' }}>
           <div>
-            <p className="wp-kicker">6.2 · IA</p>
-            <h2 className="wp-h2">First mockups</h2>
+            <h2 className="wp-h2">Exploring different directions</h2>
             <p className="wp-body">
               With a clear understanding of user needs for this first phase, I translated the
               Information Architecture into initial mockups and iterative explorations.
@@ -109,6 +107,42 @@ export function WebPortalAudit() {
             </p>
           </div>
         </div>
+
+        <article className="wp-ai-tools">
+          <p className="wp-ai-tools__intro">
+            Different tools helped me explore alternative ways of organising and presenting the
+            information. Each prototype offered a different approach to the client search
+            experience.
+          </p>
+          <div className="wp-ai-tools__grid">
+            <article className="wp-ai-tools__item">
+              <p>
+                <span className="wp-ai-tools__name">Lovable</span> explored a card-based layout
+                focused on simplicity. Search results displayed only the essential client
+                information: name, reference, account number and status. This helped me explore a
+                cleaner, more lightweight way of presenting search results.
+              </p>
+            </article>
+            <article className="wp-ai-tools__item">
+              <p>
+                <span className="wp-ai-tools__name">v0</span> introduced a dashboard alongside the
+                search experience, providing an overview of clients, alerts, time-related
+                information and reviews. Search results were presented in an expandable table,
+                allowing users to see the different accounts associated with each client and access
+                more detailed information.
+              </p>
+            </article>
+            <article className="wp-ai-tools__item">
+              <p>
+                <span className="wp-ai-tools__name">Claude</span> explored a similar dashboard
+                approach but introduced more flexibility in how search results were displayed. The
+                information was organised in a table by default, with the option to switch to a
+                card view. This allowed me to explore different ways of balancing information
+                density, readability and user preference.
+              </p>
+            </article>
+          </div>
+        </article>
       </div>
     </section>
   );
@@ -118,29 +152,106 @@ export function WebPortalWorkshop() {
   return (
     <section className="wp-section" aria-labelledby="wp-workshop-heading">
       <div className="page-container">
-        <Label>
-          <span className="wp-d-inline">UX VALIDATION WORKSHOP</span>
-          <span className="wp-m-inline">7.0 · VALIDATION WORKSHOP</span>
-        </Label>
+        <Label>9.0 · UX VALIDATION WORKSHOP</Label>
         <div className="wp-workshop">
           <div>
             <h2 id="wp-workshop-heading" className="wp-h2">
               UX Validation & Design Alignment Workshop
             </h2>
             <p className="wp-body">
-              This session brought together key stakeholders to align on{' '}
-              <H>
-                UX research findings, validate core insights, and define the direction for the Web
-                Portal MVP
-              </H>
-              . During the workshop, we reviewed interview results, confirmed key user needs, and
-              discussed early design mock-ups focused on search and client overview.
+              We brought key stakeholders together to review research findings, validate user
+              needs and discuss the early prototypes for the Web Portal MVP.
+            </p>
+            <p className="wp-body">
+              Two directions were presented for the Clients page. The discussion helped us agree
+              on what information belonged in the search experience and what should be part of
+              the wider dashboard.
             </p>
           </div>
           <img
             src={assets.meeting}
             alt="Workshop with stakeholders reviewing Web Portal designs around a table"
           />
+        </div>
+
+        <div className="wp-options">
+          <article className="wp-option wp-option--chosen">
+            <div className="wp-option__frame">
+              <WebPortalLightbox
+                src={assets.option1}
+                alt="Option 1 Clients page focused on search and recently searched clients, with results in a table"
+              >
+                <img
+                  src={assets.option1}
+                  alt="Option 1 Clients page focused on search and recently searched clients, with results in a table"
+                  width={2880}
+                  height={2048}
+                />
+              </WebPortalLightbox>
+            </div>
+            <div className="wp-option__body">
+              <div className="wp-option__heading">
+                <h3>Option 1 · Focused client search</h3>
+                <span className="wp-option__tag wp-option__tag--chosen">CHOSEN</span>
+              </div>
+              <p>
+                A clean Clients page focused on search and recently searched clients, with results
+                displayed in a table only when needed.
+              </p>
+              <p>
+                I combined ideas from my Claude and Lovable explorations, but parked the card-based
+                view for later, as it required additional development effort.
+              </p>
+              <p>
+                <strong>Why we chose it:</strong> To keep the MVP focused on core functionality,
+                reduce implementation complexity and prioritise the essential search experience.
+              </p>
+            </div>
+          </article>
+
+          <article className="wp-option">
+            <div className="wp-option__frame">
+              <WebPortalLightbox
+                src={assets.option2}
+                alt="Option 2 Clients page combining search with recent activity and recently searched clients"
+              >
+                <img
+                  src={assets.option2}
+                  alt="Option 2 Clients page combining search with recent activity and recently searched clients"
+                  width={2880}
+                  height={2048}
+                />
+              </WebPortalLightbox>
+            </div>
+            <div className="wp-option__body">
+              <div className="wp-option__heading">
+                <h3>Option 2 · Search and recent activity</h3>
+                <span className="wp-option__tag wp-option__tag--parked">NOT SELECTED</span>
+              </div>
+              <p>
+                This direction combined the search area with two additional sections: recent client
+                activity and recently searched clients. The results table would appear only after a
+                search was performed.
+              </p>
+              <p>
+                The concept was well received by the Product Manager, but we agreed that recent
+                activity and client overviews belonged in the Dashboard rather than the Clients
+                page. Some ideas explored through v0 were therefore not carried forward.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div className="wp-options__close">
+          <p className="wp-body">
+            We agreed to separate client search from dashboard information. Recent activity and
+            client overviews moved to the Dashboard, while the Clients page remained focused on
+            search.
+          </p>
+          <p className="wp-body">
+            This decision shaped the MVP&apos;s information architecture and helped keep the initial
+            scope focused on essential functionality.
+          </p>
         </div>
       </div>
     </section>
@@ -151,11 +262,8 @@ export function WebPortalDesign() {
   return (
     <section className="wp-section" aria-labelledby="wp-design-heading">
       <div className="page-container">
-        <Label id="wp-design-heading">
-          <span className="wp-d-inline">DESIGN</span>
-          <span className="wp-m-inline">8.0 · DESIGN</span>
-        </Label>
-        <p className="wp-body wp-center">
+        <Label id="wp-design-heading">10.0 · DESIGN</Label>
+        <p className="wp-body">
           Turning insights from user interviews, UX validation, and design alignment into a real
           product.
         </p>
@@ -177,21 +285,6 @@ export function WebPortalDesign() {
           </ul>
         </article>
         <WebPortalGallery label="Search experience screens" screens={assets.searchScreens} />
-
-        <h3 className="wp-subhead">CLIENT OVERVIEW EXPERIENCE</h3>
-        <article className="wp-card wp-outcomes">
-          <h3>INTENDED CLIENT OVERVIEW BENEFITS</h3>
-          <ul>
-            <li>A single source of truth for all client information.</li>
-            <li>Faster account analysis through a clear tabbed interface.</li>
-            <li>At-a-glance insights using KPI cards and summary widgets.</li>
-            <li>Improved relationship management with quick access to contact information.</li>
-            <li>
-              A modular dashboard that can easily accommodate future widgets and product types.
-            </li>
-          </ul>
-        </article>
-        <WebPortalGallery label="Client overview screens" screens={assets.overviewScreens} />
       </div>
     </section>
   );

@@ -23,7 +23,7 @@ export function WebPortalNavigation() {
   return (
     <section className="wp-section" aria-labelledby="wp-nav-heading">
       <div className="page-container">
-        <Label>6.0 · NAVIGATION & INFORMATION ARCHITECTURE</Label>
+        <Label>7.0 · NAVIGATION & INFORMATION ARCHITECTURE</Label>
         <h2 id="wp-nav-heading" className="wp-h2">
           From a confusing menu to a clearer navigation structure
         </h2>

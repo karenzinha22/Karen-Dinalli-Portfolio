@@ -13,15 +13,30 @@ export const assets = {
   overviewDesktop: '/images/case-studies/webportal/overview-desktop.svg',
   overviewMobile: '/images/case-studies/webportal/overview-mobile.svg',
   meeting: '/images/case-studies/webportal/meeting.png',
+  option1: '/images/case-studies/webportal/option-1.png',
+  option2: '/images/case-studies/webportal/option-2.png',
+  problemScreens: [
+    {
+      src: '/images/case-studies/webportal/webportal-1.png',
+      alt: 'Legacy Web Portal dashboard with pending activities, activity summary, and workload widgets',
+    },
+    {
+      src: '/images/case-studies/webportal/webportal-2.png',
+      alt: 'Legacy Web Portal search menu listing contact and account lookup options',
+    },
+    {
+      src: '/images/case-studies/webportal/webportal-3.png',
+      alt: 'Legacy Web Portal client menu expanded over the dashboard',
+    },
+    {
+      src: '/images/case-studies/webportal/webportal-4.png',
+      alt: 'Legacy Web Portal external reference search results in a dense table',
+    },
+  ],
   searchScreens: [
     { src: '/images/case-studies/webportal/iteration-01-dashboard.png', title: 'Dashboard' },
     { src: '/images/case-studies/webportal/iteration-02-search.png', title: 'Search' },
     { src: '/images/case-studies/webportal/iteration-03-auto-complete.png', title: 'Auto-complete' },
     { src: '/images/case-studies/webportal/iteration-04-result.png', title: 'Search Results' },
-  ],
-  overviewScreens: [
-    { src: '/images/case-studies/webportal/iteration-01-client-overview.png', title: 'Client Overview' },
-    { src: '/images/case-studies/webportal/iteration-02-savings.png', title: 'Savings' },
-    { src: '/images/case-studies/webportal/iteration-03-investements.png', title: 'Investments' },
   ],
 };

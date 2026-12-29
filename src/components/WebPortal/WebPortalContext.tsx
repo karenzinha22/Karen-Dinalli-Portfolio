@@ -1,9 +1,5 @@
 import { H, Label } from './WebPortalPrimitives';
-import { WebPortalLightbox } from './WebPortalLightbox';
 import { assets } from './webportalAssets';
-
-const oldScreensAlt =
-  'Legacy Web Portal screens and key challenges: brand experience misalignment, outdated UI and interaction patterns, high cognitive load in complex workflows, limited scalability, accessibility and access issues, and inability to support future-ready experiences';
 
 export function WebPortalContext() {
   return (
@@ -20,12 +16,6 @@ export function WebPortalContext() {
               collaborate, and manage their daily operations. It connects{' '}
               <H>front office, middle office, and back office</H> users within a single
               environment, making it a critical touchpoint for multiple user journeys.
-            </p>
-            <p className="wp-body">
-              Given the diversity of users and tasks, the platform must balance flexibility
-              with consistency. Features like role-based access and activity tracking are not
-              only functional requirements but also key elements that shape trust, transparency,
-              and user confidence in the system.
             </p>
           </div>
           <div className="wp-stack">
@@ -90,29 +80,24 @@ export function WebPortalProblem() {
           The portal became a bottleneck
         </h2>
         <p className="wp-body">
-          A few months ago, I was approached to assess the current state of the Web Portal,
-          which had become a <H>critical pain point</H> across multiple dimensions, especially
-          from a user experience and design perspective.
-        </p>
-        <p className="wp-body">
-          Although Ohpen positions itself as a modern alternative to legacy banking systems,
-          the Web Portal as the primary client-facing interface fails to reflect this vision.{' '}
-          <H>
-            The experience feels outdated, both visually and functionally, creating a disconnect
-            between the brand promise and what users actually encounter.
-          </H>{' '}
-          This inconsistency negatively impacts trust, perceived innovation, and overall
-          credibility.
+          A few months ago, Patricia and I were asked to assess the Web Portal, which had
+          become a major pain point for users. Despite Ohpen&apos;s positioning as a modern
+          banking platform, its main client-facing interface still felt outdated, both
+          visually and functionally. The experience no longer reflected the product&apos;s
+          vision, affecting usability and the trust we wanted to build with clients.
         </p>
 
-        <div className="wp-old-screens">
-          <img className="wp-d" src={assets.oldScreensDesktop} alt={oldScreensAlt} />
-          <div className="wp-m">
-            <WebPortalLightbox src={assets.oldScreensMobile} alt={oldScreensAlt}>
-              <img src={assets.oldScreensMobile} alt={oldScreensAlt} />
-            </WebPortalLightbox>
-          </div>
-        </div>
+        <ul
+          className="wp-gallery wp-gallery--compact"
+          aria-label="Legacy Web Portal screens"
+          tabIndex={0}
+        >
+          {assets.problemScreens.map((screen) => (
+            <li key={screen.src} className="wp-gallery__card">
+              <img src={screen.src} alt={screen.alt} width={1920} height={963} />
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
@@ -159,8 +144,8 @@ export function WebPortalScope() {
         </div>
 
         <article className="wp-dark" style={{ marginTop: '2rem' }}>
-          <h3>DESIGN OPPORTUNITY</h3>
-          <p>
+          <h3 className="wp-dark__opportunity">DESIGN OPPORTUNITY</h3>
+          <p className="wp-dark__opportunity-copy">
             Focusing on <H>Contact & Account Management</H> allowed us to rethink a high-impact,
             high-frequency experience — transforming it from a source of friction into a
             foundation for a more modern, scalable, and user-centered platform.
