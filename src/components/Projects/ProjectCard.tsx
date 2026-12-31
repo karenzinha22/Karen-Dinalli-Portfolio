@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import { Button } from '../Button/Button';
+import { Tag } from '../Tag/Tag';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import type { DescriptionPart, Project } from './types';
 import './Projects.css';
@@ -107,8 +108,8 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="project-card__details reveal-stagger">
           <ul className="project-card__tags">
             {project.tags.map((tag) => (
-              <li key={tag} className="project-card__tag">
-                {tag}
+              <li key={tag}>
+                <Tag variant="discipline" label={tag} />
               </li>
             ))}
           </ul>

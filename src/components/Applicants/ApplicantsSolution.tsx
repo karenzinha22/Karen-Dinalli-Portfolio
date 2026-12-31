@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { WebPortalLightbox } from '../WebPortal/WebPortalLightbox';
 import { assets } from './applicantsAssets';
 
@@ -64,7 +65,9 @@ export function ApplicantsSolution() {
 
         {steps.map((step) => (
           <article
-            className={`ap-solution${step.flip ? ' ap-solution--flip' : ''}`}
+            className={`ap-solution${step.flip ? ' ap-solution--flip' : ''}${
+              step.index === '01' ? ' ap-solution--lead' : ''
+            }`}
             key={step.index}
           >
             <div className="ap-solution__copy">
@@ -114,9 +117,11 @@ export function ApplicantsSolution() {
             The issue wasn&apos;t one screen, so the fix isn&apos;t either. The same
             patterns apply to all six applicant steps.
           </p>
-          <ul className="ap-pills">
+          <ul className="tag-list">
             {journeySteps.map((step) => (
-              <li key={step}>{step}</li>
+              <li key={step}>
+                <Tag variant="basic" label={step} />
+              </li>
             ))}
           </ul>
         </div>

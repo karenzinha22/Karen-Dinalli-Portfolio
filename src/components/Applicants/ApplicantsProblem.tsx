@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { assets } from './applicantsAssets';
 
 const problems = [
@@ -75,9 +76,11 @@ export function ApplicantsProblem() {
           <h3>The real problem wasn&apos;t the validation. It was the lack of feedback.</h3>
           <div>
             <p>The system knew what was missing and blocked incomplete applications. It never explained:</p>
-            <ul className="ap-chips">
+            <ul className="tag-list ap-chips">
               {questions.map((question) => (
-                <li key={question}>{question}</li>
+                <li key={question}>
+                  <Tag variant="discipline" label={question} />
+                </li>
               ))}
             </ul>
           </div>

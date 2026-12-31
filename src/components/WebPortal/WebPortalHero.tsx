@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { Tag } from '../Tag/Tag';
 import { assets } from './webportalAssets';
 
 export function WebPortalHero() {
@@ -14,7 +15,12 @@ export function WebPortalHero() {
         <div className="wp-hero__rule" />
 
         <div className="wp-hero__intro">
-          <p className="wp-hero__badge">IN PROGRESS</p>
+          <Tag
+            variant="status"
+            status="in-progress"
+            label="IN PROGRESS"
+            className="wp-hero__badge"
+          />
           <h1 id="webportal-heading" className="wp-hero__title">
             Web Portal 2.0
           </h1>
@@ -45,10 +51,7 @@ export function WebPortalHero() {
             </dd>
           </div>
           <div>
-            <dt>
-              <span className="wp-d-inline">Year</span>
-              <span className="wp-m-inline">YEAR</span>
-            </dt>
+            <dt>YEAR</dt>
             <dd>2026</dd>
           </div>
         </dl>

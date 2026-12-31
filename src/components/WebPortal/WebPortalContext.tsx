@@ -20,7 +20,7 @@ export function WebPortalContext() {
           </div>
           <div className="wp-stack">
             <article className="wp-card">
-              <h3 className="wp-card__title">FRONT OFFICE</h3>
+              <h3 className="wp-card__title">Front office</h3>
               <p className="wp-body wp-d">
                 The platform supports relationship management by giving teams access to client
                 information, activity history, and communication tools. The focus here is on{' '}
@@ -35,7 +35,7 @@ export function WebPortalContext() {
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-card__title">MIDDLE & BACK OFFICE</h3>
+              <h3 className="wp-card__title">Middle & back office</h3>
               <p className="wp-body wp-d">
                 The platform facilitates more complex workflows such as order processing,
                 portfolio management, product handling, valuations, and reporting. These tasks
@@ -113,19 +113,19 @@ export function WebPortalScope() {
           </div>
           <div className="wp-stack">
             <article className="wp-card">
-              <h3 className="wp-card__title">⚠️ HIGH FRICTION</h3>
+              <h3 className="wp-card__title">⚠️ High friction</h3>
               <p className="wp-body">
                 Users described it as <strong>slow and complex</strong>
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-card__title">📊 HIGH USAGE</h3>
+              <h3 className="wp-card__title">📊 High usage</h3>
               <p className="wp-body">
                 CAMP was designed to address approximately <strong>37% of advisor clicks</strong>
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-card__title">💼 BUSINESS CRITICAL</h3>
+              <h3 className="wp-card__title">💼 Business critical</h3>
               <p className="wp-body">
                 Impacts <strong>satisfaction & sales conversations</strong>
               </p>
@@ -134,7 +134,7 @@ export function WebPortalScope() {
         </div>
 
         <article className="wp-dark" style={{ marginTop: '2rem' }}>
-          <h3 className="wp-dark__opportunity">DESIGN OPPORTUNITY</h3>
+          <h3 className="wp-dark__opportunity">Design opportunity</h3>
           <p className="wp-dark__opportunity-copy">
             Focusing on <H>Contact & Account Management</H> allowed us to rethink a high-impact,
             high-frequency experience — transforming it from a source of friction into a

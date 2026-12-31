@@ -1,4 +1,4 @@
-import { Button } from '../Button/Button';
+import { CaseStudyEnd } from '../CaseStudyEnd/CaseStudyEnd';
 
 export function ApplicantsClose() {
   return (
@@ -21,21 +21,7 @@ export function ApplicantsClose() {
         </div>
       </section>
 
-      <section className="ap-end" aria-label="End of case study">
-        <div>
-          <h2>you&apos;ve reached the end!</h2>
-          <p>Thanks for your attention :)</p>
-        </div>
-        <Button
-          icon={false}
-          onClick={() => {
-            const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-            window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-          }}
-        >
-          BACK TO THE TOP
-        </Button>
-      </section>
+      <CaseStudyEnd nextLabel="WEBPORTAL" nextHref="/projects/webportal" />
     </>
   );
 }

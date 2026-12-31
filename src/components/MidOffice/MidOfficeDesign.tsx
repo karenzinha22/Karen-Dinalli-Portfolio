@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { H, Label } from '../WebPortal/WebPortalPrimitives';
 import { MidOfficeFigure } from './MidOfficeFigure';
 import { assets } from './midofficeAssets';
@@ -44,7 +45,6 @@ export function MidOfficeProcess() {
 
         <div className="wp-split mo-block">
           <div>
-            <p className="wp-kicker">FLOWS AND SKETCHING</p>
             <h3 className="wp-h3">First mockups</h3>
             <p className="wp-body">
               We mapped core MidOffice workflows across different user roles, exploring various
@@ -57,7 +57,7 @@ export function MidOfficeProcess() {
           />
         </div>
 
-        <h3 className="wp-subhead">FIRST SCENARIO: CASE LIST</h3>
+        <h3 className="wp-h3 wp-subhead">First scenario: case list</h3>
         <MidOfficeFigure
           src={assets.caseList}
           alt="Case list scenario from login to dashboard, case list, and case overview"
@@ -68,7 +68,7 @@ export function MidOfficeProcess() {
           alt="Case list insights and low-fidelity wireframes for login, dashboard, case list, and case overview"
         />
 
-        <h3 className="wp-subhead">SECOND SCENARIO: TASK LIST</h3>
+        <h3 className="wp-h3 wp-subhead">Second scenario: task list</h3>
         <MidOfficeFigure
           src={assets.taskList}
           alt="Task list scenario from login to dashboard, task list, and the task"
@@ -112,20 +112,22 @@ export function MidOfficeScreens() {
             establishes the design language, interaction patterns, and component library that the
             rest of the product inherits.
           </p>
-          <ul className="mo-chips">
+          <ul className="tag-list mo-chips">
             {screenReasons.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item}>
+                <Tag variant="discipline" label={item} />
+              </li>
             ))}
           </ul>
         </article>
 
-        <h3 className="wp-subhead">USER STORY 1</h3>
+        <h3 className="wp-h3 wp-subhead">User story 1</h3>
         <blockquote className="mo-story">
           As a user, I want immediate access to my most relevant information and actions so that I
           can start working on cases without navigating through multiple screens.
         </blockquote>
         <article className="wp-card wp-outcomes mo-block">
-          <h3>CASE LIST & CASE OVERVIEW</h3>
+          <h3>Case list & case overview</h3>
           <ul>
             {storyOneFeedback.map((item) => (
               <li key={item}>{item}</li>
@@ -133,14 +135,14 @@ export function MidOfficeScreens() {
           </ul>
         </article>
 
-        <h3 className="wp-subhead">USER STORY 2</h3>
+        <h3 className="wp-h3 wp-subhead">User story 2</h3>
         <blockquote className="mo-story">
           As a task executor, I want to work through my task queue in a distraction-free
           environment with auto-advance, so that I can maintain momentum and complete work
           efficiently.
         </blockquote>
         <article className="wp-card wp-outcomes mo-story-gap">
-          <h3>TASK LIST</h3>
+          <h3>Task list</h3>
           <ul>
             {storyTwoFeedback.map((item) => (
               <li key={item}>{item}</li>

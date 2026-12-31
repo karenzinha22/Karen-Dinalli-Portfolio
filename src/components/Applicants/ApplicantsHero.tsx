@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { Tag } from '../Tag/Tag';
 import { WebPortalLightbox } from '../WebPortal/WebPortalLightbox';
 import { assets } from './applicantsAssets';
 
@@ -22,7 +23,12 @@ export function ApplicantsHero() {
           </Link>
 
           <div className="ap-hero__copy">
-            <p className="ap-status">IN REVIEW</p>
+            <Tag
+              variant="status"
+              status="in-review"
+              label="IN REVIEW"
+              className="ap-status"
+            />
             <h1 className="ap-hero__title">
               Every applicant visible.
               <br />

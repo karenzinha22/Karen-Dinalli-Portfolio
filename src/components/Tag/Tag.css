@@ -1,0 +1,187 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.tag__label {
+  display: inline-block;
+}
+
+.tag__icon {
+  display: block;
+  flex: none;
+}
+
+.tag--discipline {
+  background: #fcfbf8;
+  border-color: #d8d0c2;
+}
+
+.tag--basic {
+  border-color: #d8d0c2;
+}
+
+.tag--status {
+  gap: 6px;
+  min-height: 26px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.tag__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.tag--status-draft {
+  background: #efece7;
+  color: #6c6861;
+}
+
+.tag--status-draft .tag__dot {
+  background: #6c6861;
+}
+
+.tag--status-in-progress {
+  background: #f6ffed;
+  color: #237804;
+}
+
+.tag--status-in-progress .tag__dot {
+  background: #237804;
+}
+
+.tag--status-in-review {
+  background: #f3ebdc;
+  color: #624d29;
+}
+
+.tag--status-in-review .tag__dot {
+  background: #624d29;
+}
+
+.tag--status-published {
+  background: #f1f3f5;
+  color: #4f606c;
+}
+
+.tag--status-published .tag__dot {
+  background: #4f606c;
+}
+
+.tag--status-archived {
+  background: #faedeb;
+  color: #ab3f31;
+}
+
+.tag--status-archived .tag__dot {
+  background: #ab3f31;
+}
+
+.tag--colorful {
+  color: var(--color-ink);
+}
+
+.tag--color-red {
+  background: #faedeb;
+  border-color: #ab3f31;
+}
+
+.tag--color-orange {
+  background: #fff7e6;
+  border-color: #ffd591;
+}
+
+.tag--color-gold {
+  background: #fffbe6;
+  border-color: #ffe58f;
+}
+
+.tag--color-lime {
+  background: #fcffe6;
+  border-color: #eaff8f;
+}
+
+.tag--color-green {
+  background: #f6ffed;
+  border-color: #b7eb8f;
+}
+
+.tag--color-cyan {
+  background: #e6fffb;
+  border-color: #87e8de;
+}
+
+.tag--color-blue {
+  background: #e6f4ff;
+  border-color: #91caff;
+}
+
+.tag--color-indigo {
+  background: #f0f5ff;
+  border-color: #adc6ff;
+}
+
+.tag--color-purple {
+  background: #f9f0ff;
+  border-color: #d3adf7;
+}
+
+.tag--color-magenta {
+  background: #fff0f6;
+  border-color: #ffadd2;
+}
+
+.tag--borderless {
+  border-color: transparent;
+}
+
+.tag--icon-only {
+  width: 32px;
+  padding-inline: 8px;
+}
+
+.tag--add,
+.tag--removable {
+  cursor: default;
+}
+
+button.tag {
+  cursor: pointer;
+}
+
+button.tag:focus-visible {
+  outline: 2px solid var(--color-vermilion);
+  outline-offset: 3px;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-list > li {
+  display: flex;
+}

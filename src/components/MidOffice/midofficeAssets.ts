@@ -36,9 +36,9 @@ export const assets = {
   validation: `${base}/validation.png`,
   finalDesign: `${base}/user-1.svg`,
   finalScreens: [
-    { src: `${base}/iteration-02-case-list.png`, title: 'Case List' },
-    { src: `${base}/iteration-03-case-overview.png`, title: 'Case Overview' },
-    { src: `${base}/iteration-04-task-list.png`, title: 'Task List' },
+    { src: `${base}/iteration-02-case-list.png`, title: 'Case list' },
+    { src: `${base}/iteration-03-case-overview.png`, title: 'Case overview' },
+    { src: `${base}/iteration-04-task-list.png`, title: 'Task list' },
     { src: `${base}/iteration-05-assessment.png`, title: 'Assessment' },
     { src: `${base}/iteration-01-dashboard.png`, title: 'Dashboard' },
   ],

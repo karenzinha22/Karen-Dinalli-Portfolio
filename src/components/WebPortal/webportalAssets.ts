@@ -23,6 +23,6 @@ export const assets = {
     { src: '/images/case-studies/webportal/iteration-01-dashboard.png', title: 'Dashboard' },
     { src: '/images/case-studies/webportal/iteration-02-search.png', title: 'Search' },
     { src: '/images/case-studies/webportal/iteration-03-auto-complete.png', title: 'Auto-complete' },
-    { src: '/images/case-studies/webportal/iteration-04-result.png', title: 'Search Results' },
+    { src: '/images/case-studies/webportal/iteration-04-result.png', title: 'Search results' },
   ],
 };

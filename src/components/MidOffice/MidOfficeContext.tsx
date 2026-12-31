@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { H, Label } from '../WebPortal/WebPortalPrimitives';
 import { assets } from './midofficeAssets';
 
@@ -14,7 +15,7 @@ const limits = [
 
 const goalColumns = [
   {
-    title: 'USER GOALS',
+    title: 'User goals',
     items: [
       'Improve usability',
       'Simplify navigation',
@@ -23,7 +24,7 @@ const goalColumns = [
     ],
   },
   {
-    title: 'BUSINESS GOALS',
+    title: 'Business goals',
     items: [
       'Reduce technical debt',
       'Improve scalability',
@@ -32,7 +33,7 @@ const goalColumns = [
     ],
   },
   {
-    title: 'TECHNICAL GOALS',
+    title: 'Technical goals',
     items: [
       'Modernize frontend',
       'Improve performance',
@@ -95,9 +96,6 @@ export function MidOfficeOverview() {
               The Platform
             </h2>
             <p className="wp-body">
-              <strong>What is MidOffice?</strong>
-            </p>
-            <p className="wp-body">
               MidOffice is a mortgage application processing platform built to automate and manage
               the journey from application submission to lending decision.
             </p>
@@ -109,7 +107,7 @@ export function MidOfficeOverview() {
           </div>
           <div className="wp-stack">
             <article className="wp-card">
-              <h3 className="wp-card__title">LEGACY PLATFORM MODERNIZATION</h3>
+              <h3 className="wp-card__title">Legacy platform modernization</h3>
               <p className="wp-body">
                 The platform was built more than 12 years ago and relied on an outdated UI and
                 legacy frontend technology (GWT), making it difficult to scale, maintain, and
@@ -117,7 +115,7 @@ export function MidOfficeOverview() {
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-card__title">BEYOND MIGRATION</h3>
+              <h3 className="wp-card__title">Beyond migration</h3>
               <p className="wp-body">
                 While the initial initiative focused on frontend migration, the team identified a
                 far greater opportunity to <H>redesign the entire experience</H> and modernize the
@@ -235,18 +233,22 @@ export function MidOfficeTeam() {
           </div>
           <div className="wp-stack">
             <article className="wp-card">
-              <h3 className="wp-card__title">THE TEAM</h3>
-              <ul className="mo-chips">
+              <h3 className="wp-card__title">The team</h3>
+              <ul className="tag-list mo-chips">
                 {team.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>
+                    <Tag variant="discipline" label={item} />
+                  </li>
                 ))}
               </ul>
             </article>
             <article className="wp-card">
-              <h3 className="wp-card__title">MY CONTRIBUTION</h3>
-              <ul className="mo-chips mo-chips--contribution">
+              <h3 className="wp-card__title">My contribution</h3>
+              <ul className="tag-list mo-chips mo-chips--contribution">
                 {contribution.map((item) => (
-                  <li key={item}>{item}</li>
+                  <li key={item}>
+                    <Tag variant="discipline" label={item} />
+                  </li>
                 ))}
               </ul>
             </article>

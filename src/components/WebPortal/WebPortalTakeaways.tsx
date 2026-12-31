@@ -1,4 +1,5 @@
-import { Button } from '../Button/Button';
+import { CaseStudyEnd } from '../CaseStudyEnd/CaseStudyEnd';
+import { Tag } from '../Tag/Tag';
 import { H, Label } from './WebPortalPrimitives';
 
 export function WebPortalTakeaways() {
@@ -8,7 +9,7 @@ export function WebPortalTakeaways() {
         <Label id="wp-takeaways-heading">11.0 · TAKEAWAYS</Label>
         <div className="wp-stack">
           <article className="wp-card wp-takeaway">
-            <h3>MVP SCOPE & PRODUCT DIRECTION</h3>
+            <h3>MVP scope & product direction</h3>
             <p className="wp-body">
               Collaborated with Patricia to define the UX direction and shape key product decisions
               for the Web Portal MVP. Partnered closely with Engineering to prioritise high-impact
@@ -16,14 +17,14 @@ export function WebPortalTakeaways() {
             </p>
           </article>
           <article className="wp-card wp-takeaway">
-            <h3>CROSS-FUNCTIONAL ALIGNMENT</h3>
+            <h3>Cross-functional alignment</h3>
             <p className="wp-body">
               Established strong alignment across design, product, and business from the outset,
               enabling faster decision-making and consistent focus on user and business value.
             </p>
           </article>
           <article className="wp-card wp-takeaway">
-            <h3>PRODUCT STRATEGY & VALUE DEFINITION</h3>
+            <h3>Product strategy & value definition</h3>
             <p className="wp-body">
               Collaborated with stakeholders to define the Web Portal's value proposition,
               translating user insights into clear product priorities intended to support future
@@ -33,7 +34,7 @@ export function WebPortalTakeaways() {
         </div>
 
         <article className="wp-dark wp-balance" style={{ marginTop: '2rem' }}>
-          <h2>BALANCING SPEED VS. DISCOVERY</h2>
+          <h2>Balancing speed vs. discovery</h2>
           <p>
             Not everything followed an ideal process. While the development team was eager to start
             frontend implementation, user interviews had not yet been conducted.
@@ -70,10 +71,16 @@ export function WebPortalInProgress() {
           Design is currently focused on the{' '}
           <H>Client Module Navigation, Transactions and Portfolio</H>.
         </p>
-        <ul className="wp-progress__pills">
-          <li>Interaction patterns</li>
-          <li>A/B Testing</li>
-          <li>UI decisions</li>
+        <ul className="tag-list wp-progress__pills">
+          <li>
+            <Tag variant="basic" label="Interaction patterns" />
+          </li>
+          <li>
+            <Tag variant="basic" label="A/B Testing" />
+          </li>
+          <li>
+            <Tag variant="basic" label="UI decisions" />
+          </li>
         </ul>
 
         <aside className="wp-disclaimer">
@@ -94,18 +101,5 @@ export function WebPortalInProgress() {
 }
 
 export function WebPortalEnd() {
-  return (
-    <section className="wp-end" aria-label="End of case study">
-      <div className="page-container">
-        <h2>you've reached the end!</h2>
-        <p>Thanks for your attention :)</p>
-        <Button
-          icon={false}
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-        >
-          BACK TO THE TOP
-        </Button>
-      </div>
-    </section>
-  );
+  return <CaseStudyEnd nextLabel="MIDOFFICE" nextHref="/projects/midoffice" />;
 }

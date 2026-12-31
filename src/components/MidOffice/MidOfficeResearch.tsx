@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { H, Label } from '../WebPortal/WebPortalPrimitives';
 import { MidOfficeFigure } from './MidOfficeFigure';
 import { assets } from './midofficeAssets';
@@ -11,22 +12,22 @@ const keyNumbers = [
 
 const opportunities = [
   {
-    title: 'TASK OWNERSHIP & ASSIGNMENT',
+    title: 'Task ownership & assignment',
     tag: 'TASK MANAGEMENT',
     body: 'Introduce file ownership visibility in task list and assessments. Enable assigning dossiers to specific team members with status indicators.',
   },
   {
-    title: 'IN-PLATFORM ALERT SYSTEM',
+    title: 'In-platform alert system',
     tag: 'NOTIFICATIONS',
     body: 'Build a notification layer for document uploads, task assignments, and status changes eliminating blind spots across all user types.',
   },
   {
-    title: 'SEARCH, FILTERS & STEP FLOW',
+    title: 'Search, filters & step flow',
     tag: 'NAVIGATION',
     body: 'Enable partial-match and address-based search. Introduce advanced filtering in task list. Reduce back-and-forth between workflow steps.',
   },
   {
-    title: 'READABILITY & VISUAL CLARITY',
+    title: 'Readability & visual clarity',
     tag: 'UI & ACCESSIBILITY',
     body: 'Increase font size, improve contrast ratios, clarify progress bar labels, and simplify dense screens like Property Details for role-relevant views.',
   },
@@ -128,19 +129,19 @@ export function MidOfficeFindings() {
           <cite>Anonymous User</cite>
         </blockquote>
 
-        <h3 className="wp-subhead">DESIGN OPPORTUNITIES</h3>
+        <h3 className="wp-h3 wp-subhead">Design opportunities</h3>
         <div className="mo-cards-2">
           {opportunities.map((item) => (
             <article key={item.title} className="wp-card">
               <h3 className="wp-card__title">{item.title}</h3>
-              <p className="mo-tag">{item.tag}</p>
+              <Tag variant="basic" label={item.tag} className="mo-tag" />
               <p className="wp-body">{item.body}</p>
             </article>
           ))}
         </div>
 
         <article className="wp-dark mo-block">
-          <h3>BASED ON THESE FINDINGS</h3>
+          <h3 className="wp-dark__findings">Based on these findings</h3>
           <p className="mo-findings-lead">
             The platform had the functionality. What it lacked was clarity, relevance and
             flexibility.

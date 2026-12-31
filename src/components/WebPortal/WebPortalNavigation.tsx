@@ -14,7 +14,7 @@ function NavFigure({ src, alt, caption }: { src: string; alt: string; caption: s
           <img src={src} alt={alt} />
         </WebPortalLightbox>
       </div>
-      <p className="wp-caption">{caption}</p>
+      <p className="wp-caption wp-caption--center">{caption}</p>
     </>
   );
 }
@@ -28,7 +28,7 @@ export function WebPortalNavigation() {
           From a confusing menu to a clearer navigation structure
         </h2>
 
-        <h3 className="wp-subhead">1. FULL NAVIGATION AUDIT</h3>
+        <h3 className="wp-h3 wp-subhead">1. Full navigation audit</h3>
         <p className="wp-body">
           In my first meeting with the Product Manager, I proposed researching the navigation
           before redesigning it. The audit mapped a menu of{' '}
@@ -40,7 +40,7 @@ export function WebPortalNavigation() {
           caption="The original menu put the whole platform in one bar. Categories were unclear, and tasks were hard to place."
         />
 
-        <h3 className="wp-subhead">2. WHY CLIENTS FIRST</h3>
+        <h3 className="wp-h3 wp-subhead">2. Why clients first</h3>
         <p className="wp-body">
           The Client module held <H>36 sub-menus</H> and represented{' '}
           <H>approximately 37% of advisor clicks</H>. The first phase focused there.
@@ -51,7 +51,7 @@ export function WebPortalNavigation() {
           caption="Clients accounted for 36 of about 157 navigation entries, which made it the first module to restructure."
         />
 
-        <h3 className="wp-subhead">3. FROM RESEARCH TO A PROPOSED STRUCTURE</h3>
+        <h3 className="wp-h3 wp-subhead">3. From research to a proposed structure</h3>
         <p className="wp-body">
           Card sorting on the Client module showed which sub-menus users expected to find
           together. The proposal groups the original{' '}
@@ -70,7 +70,7 @@ export function WebPortalNavigation() {
           caption="The five sections sit inside the client, while global navigation stays available."
         />
 
-        <h3 className="wp-subhead">4. APPLYING THE STRUCTURE</h3>
+        <h3 className="wp-h3 wp-subhead">4. Applying the structure</h3>
         <p className="wp-body">
           The same five sections hold different items when Savings or Investments is the active
           account type.

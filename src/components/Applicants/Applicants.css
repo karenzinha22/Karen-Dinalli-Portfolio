@@ -17,12 +17,14 @@
   --ap-ochre-300: #dcc297;
   --ap-ochre-600: #a78346;
   --ap-ochre-800: #624d29;
-  --ap-column: min(1200px, calc(100% - 40px));
+  --ap-column: min(
+    var(--container-max),
+    100% - 2 * var(--page-padding-min)
+  );
 
   display: flex;
   flex-direction: column;
   gap: 0;
-  padding-top: calc(var(--navbar-height) + 28px);
   background: var(--color-paper);
   color: var(--color-ink);
 }
@@ -76,14 +78,14 @@
   margin: 0;
   max-width: 822px;
   font-family: var(--font-serif);
-  font-size: 32px;
+  font-size: 28px;
   font-weight: 400;
   line-height: 1.12;
   color: var(--color-ink);
 }
 
 .ap-title--compact {
-  font-size: 24px;
+  font-size: 28px;
 }
 
 .ap-lede {
@@ -94,10 +96,8 @@
   color: var(--ap-ink-400);
 }
 
-.ap-lede.ap-lede--follow,
-#applicants-approaches-heading + .ap-lede,
-#applicants-solution-heading + .ap-lede {
-  margin-top: 24px;
+.ap-lede.ap-lede--follow {
+  margin-top: 16px;
 }
 
 .ap-lede strong,
@@ -132,33 +132,11 @@
   border-radius: 2px;
 }
 
-.ap-status {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 12px;
-  border-radius: 20px;
-  background: var(--ap-ochre-100);
-  color: var(--ap-ochre-800);
-  font-size: 12px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  line-height: 18px;
-}
-
-.ap-status::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--ap-ochre-800);
-}
-
 .ap-hero__intro {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: min(1144px, 100%);
+  width: 100%;
   margin-inline: auto;
   text-align: center;
 }
@@ -182,15 +160,15 @@
   margin: 0;
   max-width: 18ch;
   font-family: var(--font-serif);
-  font-size: 32px;
+  font-size: 40px;
   font-weight: 400;
-  line-height: 1.32;
+  line-height: 1.12;
 }
 
 .ap-hero__lede {
   margin: 0;
   max-width: 40rem;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
   color: var(--ap-ink-400);
 }
@@ -215,7 +193,7 @@
 .ap-meta dt {
   margin: 0;
   color: var(--color-vermilion);
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 500;
   line-height: 1.2;
 }
@@ -288,7 +266,7 @@
 
 .ap-solution-walkthrough h3 {
   margin: 0;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.12;
 }
@@ -325,7 +303,7 @@
 
 .ap-shot__caption {
   margin: 12px 0 0;
-  font-size: 14px;
+  font-size: 12px;
   line-height: 1.4;
   color: var(--ap-ink-400);
 }
@@ -527,10 +505,9 @@
 .ap-problem p,
 .ap-finding p,
 .ap-outcome p,
-.ap-principle p,
-.ap-quote p {
+.ap-principle p {
   margin: 10px 0 0;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--ap-ink-400);
 }
@@ -553,32 +530,14 @@
 
 .ap-callout p {
   margin: 0 0 12px;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--ap-ink-400);
 }
 
-.ap-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.ap-chips li {
-  padding: 6px 12px;
-  border: 1px solid var(--ap-ochre-200);
-  border-radius: 4px;
-  background: var(--ap-snow);
-  font-size: 14px;
-  line-height: 1.65;
-}
-
 .ap-evidence__subhead {
   margin: 8px 0 0;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.12;
 }
@@ -719,7 +678,7 @@
 }
 
 .ap-client2 .ap-stat p {
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .ap-quote {
@@ -759,11 +718,11 @@
 }
 
 .ap-role .ap-lede {
-  margin-top: 16px;
+  margin-top: 20px;
 }
 
 .ap-role .ap-lede.ap-lede--follow {
-  margin-top: 20px;
+  margin-top: 16px;
 }
 
 .ap-evidence-ongoing {
@@ -776,29 +735,22 @@
 }
 
 .ap-evidence-ongoing .ap-lede {
-  margin-top: 16px;
+  margin-top: 20px;
 }
 
 .ap-evidence-ongoing .ap-lede.ap-lede--follow + .ap-lede,
 .ap-evidence-ongoing .ap-lede + .ap-lede {
-  margin-top: 20px;
+  margin-top: 16px;
 }
 
 .ap-hmw {
   padding: 28px 24px;
 }
 
-.ap-hmw__label,
-.ap-hmw .ap-hmw__label {
-  display: inline-flex;
+.ap-hmw h3 {
   margin: 0 0 20px;
-  padding: 4px 10px;
-  border-radius: 4px;
-  background: var(--ap-vermilion-50);
-  color: var(--ap-vermilion-600);
-  font-family: var(--font-sans);
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 600;
   line-height: 1.2;
 }
 
@@ -878,29 +830,6 @@
   color: var(--ap-ink-400);
 }
 
-.ap-tag {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  padding: 4px 10px;
-  border: 1px solid var(--ap-stone);
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
-.ap-tag--chosen {
-  background: var(--color-ochre);
-  color: var(--ap-snow);
-}
-
-.ap-tag--parked {
-  background: var(--ap-stone);
-  color: var(--color-ink);
-}
-
 .ap-why {
   display: grid;
   gap: 16px;
@@ -912,7 +841,8 @@
 
 .ap-why h3 {
   margin: 0;
-  font-size: 22px;
+  font-family: var(--font-sans);
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.15;
 }
@@ -947,14 +877,14 @@
 
 .ap-solution h3 {
   margin: 8px 0 0;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.15;
 }
 
 .ap-solution p {
   margin: 12px 0 0;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--ap-ink-400);
 }
@@ -977,23 +907,6 @@
   font-size: 14px;
   line-height: 1.65;
   color: var(--ap-ink-400);
-}
-
-.ap-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.ap-pills li {
-  padding: 8px 16px;
-  border-radius: 999px;
-  background: var(--ap-snow);
-  font-size: 14px;
-  line-height: 1.4;
 }
 
 .ap-outcome {
@@ -1024,7 +937,7 @@
 .ap-measure h3,
 .ap-next h3 {
   margin: 0;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -1036,7 +949,7 @@
 .ap-measure__card > p,
 .ap-next p {
   margin: 8px 0 0;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.65;
 }
 
@@ -1108,7 +1021,7 @@
 .ap-reflection p.ap-reflection__kicker {
   margin: 0;
   color: var(--color-ochre);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.2;
 }
@@ -1117,7 +1030,7 @@
   margin: 12px 0 0;
   max-width: 18em;
   font-family: var(--font-serif);
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 400;
   line-height: 1.12;
   color: var(--ap-snow);
@@ -1175,7 +1088,7 @@
 
 .ap-system-ahead__label {
   margin: 0;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 600;
   line-height: 1.2;
   color: var(--color-ink);
@@ -1184,7 +1097,7 @@
 .ap-system-ahead p:last-child {
   margin: 24px 0 0;
   max-width: 822px;
-  font-size: 18px;
+  font-size: 14px;
   line-height: 1.65;
   color: var(--ap-ink-400);
 }
@@ -1214,7 +1127,7 @@
   }
 
   .ap-role .ap-lede {
-    margin-top: 12px;
+    margin-top: 20px;
   }
 
   .ap-role .ap-lede.ap-lede--follow {
@@ -1226,7 +1139,7 @@
   }
 
   .ap-evidence-ongoing .ap-lede {
-    margin-top: 12px;
+    margin-top: 20px;
   }
 
   .ap-evidence-ongoing .ap-lede + .ap-lede {
@@ -1236,7 +1149,10 @@
 
 @media (min-width: 768px) and (max-width: 1024px) {
   .applicants-page {
-    --ap-column: min(1200px, calc(100% - 128px));
+    --ap-column: min(
+      var(--container-max),
+      100% - 2 * var(--page-padding-tablet)
+    );
   }
 
   .ap-grid-4,
@@ -1251,19 +1167,98 @@
   }
 
   .ap-why {
-    gap: 16px;
-    padding: 28px 32px;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: center;
+    column-gap: 48px;
+    gap: 16px 48px;
+    padding: 32px;
+  }
+
+  .ap-why h3 {
+    font-family: var(--font-sans);
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 1.12;
   }
 
   .ap-why__copy {
     gap: 16px;
+  }
+
+  .ap-kicker,
+  .ap-reflection__kicker,
+  .ap-reflection p.ap-reflection__kicker {
+    font-size: 16px;
+  }
+
+  .ap-title,
+  .ap-title--compact,
+  .ap-reflection h2 {
+    font-size: 32px;
+  }
+
+  .ap-lede,
+  .ap-problem p,
+  .ap-finding p,
+  .ap-outcome p,
+  .ap-principle p,
+  .ap-callout p,
+  .ap-note p,
+  .ap-option__body p,
+  .ap-why p,
+  .ap-solution p,
+  .ap-span p,
+  .ap-measure__card > p,
+  .ap-next p,
+  .ap-stat p,
+  .ap-client2 .ap-stat p,
+  .ap-reflection p,
+  .ap-system-ahead p:last-child,
+  .ap-end p {
+    font-size: 16px;
+  }
+
+  .ap-hero__title {
+    max-width: none;
+    font-size: 48px;
+    line-height: 1.05;
+  }
+
+  .ap-hero__lede {
+    font-size: 18px;
+    line-height: 1.45;
+  }
+
+  .ap-meta dt {
+    font-size: 14px;
+  }
+
+  .ap-meta dd {
+    font-size: 16px;
+  }
+
+  .ap-shot__caption {
+    font-size: 14px;
+  }
+
+  .ap-evidence__subhead,
+  .ap-solution h3,
+  .ap-measure h3,
+  .ap-next h3,
+  .ap-solution-walkthrough h3,
+  .ap-system-ahead__label,
+  .ap-hmw h3 {
+    font-size: 20px;
+  }
+
+  .ap-callout h3 {
+    font-size: 24px;
   }
 }
 
 @media (min-width: 1025px) {
   .applicants-page {
     gap: 0;
-    padding-top: calc(var(--navbar-height) + 80px);
   }
 
   .ap-hero {
@@ -1307,20 +1302,25 @@
 
   .ap-kicker {
     gap: 24px;
-    margin-bottom: 56px;
-    font-size: 18px;
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+
+  .ap-reflection__kicker,
+  .ap-reflection p.ap-reflection__kicker {
+    font-size: 16px;
   }
 
   .ap-role .ap-kicker {
-    margin-bottom: 56px;
+    margin-bottom: 24px;
   }
 
   .ap-role .ap-lede {
-    margin-top: 24px;
+    margin-top: 20px;
   }
 
   .ap-role .ap-lede.ap-lede--follow {
-    margin-top: 28px;
+    margin-top: 16px;
   }
 
   [aria-labelledby="applicants-role-heading"] .ap-stack {
@@ -1337,22 +1337,23 @@
   }
 
   .ap-evidence-ongoing .ap-lede + .ap-lede {
-    margin-top: 24px;
+    margin-top: 16px;
   }
 
   .ap-title,
   .ap-title--compact {
-    font-size: 46px;
+    font-size: 36px;
   }
 
   .ap-lede {
-    margin-top: 64px;
+    margin-top: 20px;
     font-size: 18px;
+    line-height: 1.65;
   }
 
   #applicants-solution-heading + .ap-lede,
   #applicants-evidence-heading + .ap-lede {
-    margin-top: 24px;
+    margin-top: 20px;
   }
 
   .ap-hero__copy {
@@ -1363,12 +1364,13 @@
 
   .ap-hero__title {
     max-width: none;
-    font-size: 88px;
+    font-size: 76px;
     line-height: 0.95;
   }
 
   .ap-hero__lede {
-    font-size: 24px;
+    font-size: 20px;
+    line-height: 1.45;
   }
 
   .ap-meta {
@@ -1385,11 +1387,42 @@
   }
 
   .ap-meta dt {
-    font-size: 16px;
+    font-size: 14px;
   }
 
   .ap-meta dd {
+    font-size: 16px;
+  }
+
+  .ap-shot__caption {
+    font-size: 14px;
+  }
+
+  .ap-problem p,
+  .ap-finding p,
+  .ap-outcome p,
+  .ap-principle p,
+  .ap-callout p,
+  .ap-note p,
+  .ap-option__body p,
+  .ap-why p,
+  .ap-solution p,
+  .ap-span p,
+  .ap-measure__card > p,
+  .ap-next p,
+  .ap-reflection p,
+  .ap-system-ahead p:last-child {
     font-size: 18px;
+    line-height: 1.65;
+  }
+
+  .ap-end p {
+    font-size: 16px;
+  }
+
+  .ap-solution-walkthrough h3,
+  .ap-system-ahead__label {
+    font-size: 22px;
   }
 
   .ap-shot.ap-hero__visual {
@@ -1413,8 +1446,7 @@
   .ap-bars,
   .ap-measure,
   .ap-callout,
-  .ap-client2,
-  .ap-why {
+  .ap-client2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: stretch;
   }
@@ -1436,7 +1468,8 @@
   }
 
   .ap-note p {
-    font-size: 16px;
+    font-size: 18px;
+    line-height: 1.65;
   }
 
   .ap-callout {
@@ -1445,7 +1478,7 @@
   }
 
   .ap-callout h3 {
-    font-size: 32px;
+    font-size: 28px;
   }
 
   .ap-panel {
@@ -1468,9 +1501,9 @@
   .ap-evidence__subhead,
   .ap-principle h3,
   .ap-solution h3,
-  .ap-why h3,
   .ap-measure h3,
-  .ap-next h3 {
+  .ap-next h3,
+  .ap-hmw h3 {
     font-size: 22px;
   }
 
@@ -1543,17 +1576,23 @@
 
   .ap-option__body p,
   .ap-why p {
-    font-size: 16px;
-  }
-
-  .ap-tag {
-    font-size: 16px;
+    font-size: 18px;
+    line-height: 1.65;
   }
 
   .ap-why {
+    grid-template-columns: max-content minmax(0, 1fr);
     align-items: center;
-    column-gap: 48px;
+    column-gap: 80px;
+    gap: 20px 80px;
     padding: 40px 48px;
+  }
+
+  .ap-why h3 {
+    font-family: var(--font-sans);
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 1.12;
   }
 
   .ap-why__copy {
@@ -1563,6 +1602,10 @@
   .ap-solution {
     grid-template-columns: 340px minmax(0, 1fr);
     column-gap: 48px;
+  }
+
+  .ap-solution--lead {
+    grid-template-columns: 420px minmax(0, 1fr);
   }
 
   .ap-solution--flip {
@@ -1578,6 +1621,10 @@
     justify-self: start;
   }
 
+  .ap-solution--lead .ap-shot {
+    width: 100%;
+  }
+
   .ap-solution--flip .ap-shot {
     justify-self: end;
   }
@@ -1591,7 +1638,8 @@
   }
 
   .ap-span p {
-    font-size: 16px;
+    font-size: 18px;
+    line-height: 1.65;
   }
 
   .ap-reflection {
@@ -1599,11 +1647,12 @@
   }
 
   .ap-reflection h2 {
-    font-size: 46px;
+    font-size: 36px;
   }
 
   .ap-reflection p {
     font-size: 18px;
+    line-height: 1.65;
   }
 
   .ap-end {

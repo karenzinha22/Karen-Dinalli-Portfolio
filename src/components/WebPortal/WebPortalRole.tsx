@@ -7,7 +7,7 @@ export function WebPortalRole() {
         <Label>4.0 · MY ROLE & STACK</Label>
         <div className="wp-role-split">
           <div className="wp-role">
-            <h2 id="wp-role-heading" className="wp-role__heading">
+            <h2 id="wp-role-heading" className="wp-h2">
               My role
             </h2>
             <p className="wp-body">
@@ -19,7 +19,7 @@ export function WebPortalRole() {
             </p>
           </div>
           <div className="wp-role">
-            <h3 className="wp-role__heading">Stack</h3>
+            <h3 className="wp-h2">Stack</h3>
             <p className="wp-body">
               Figma and FigJam supported the design process, from exploring ideas to creating
               and refining prototypes.

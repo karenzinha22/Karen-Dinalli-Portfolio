@@ -30,7 +30,7 @@ export function ApplicantsOpportunity() {
         </div>
 
         <article className="ap-card ap-hmw">
-          <p className="ap-hmw__label">How might we</p>
+          <h3>How might we</h3>
           <p>
             …how might we help brokers identify all applicants, understand what information
             is required from each one, and clearly see what&apos;s missing throughout the

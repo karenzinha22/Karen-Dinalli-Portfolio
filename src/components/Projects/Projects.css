@@ -236,21 +236,6 @@
   list-style: none;
 }
 
-.project-card__tag {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 32px;
-  padding: 4px 10px;
-  border: 1px solid #d8d0c2;
-  border-radius: 6px;
-  background: #fcfbf8;
-  color: var(--color-ink);
-  font-size: var(--text-meta-size);
-  font-weight: 500;
-  line-height: var(--text-meta-lh);
-}
-
 .project-card__description {
   font-size: var(--text-body-size);
   line-height: var(--text-body-lh);

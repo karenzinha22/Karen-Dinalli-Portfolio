@@ -1,11 +1,11 @@
-import { Button } from '../Button/Button';
+import { CaseStudyEnd } from '../CaseStudyEnd/CaseStudyEnd';
 import { H, Label } from '../WebPortal/WebPortalPrimitives';
 import { MidOfficeFigure } from './MidOfficeFigure';
 import { assets } from './midofficeAssets';
 
 const rounds = [
   {
-    title: 'ROUND 1 · CASE OVERVIEW',
+    title: 'Round 1 · case overview',
     tested:
       'We tested how users interact with the Case Overview page, focusing on their ability to find and prioritise key information, navigate the page efficiently, and access important actions and collaboration details.',
     learned: (
@@ -19,7 +19,7 @@ const rounds = [
       'We reorganised the information hierarchy to surface the most critical information first and increased the visibility of collaboration elements. We also removed unnecessary content, simplifying the Case Overview.',
   },
   {
-    title: 'ROUND 2 · TASK LIST',
+    title: 'Round 2 · task list',
     tested:
       'We tested if prioritizing personal tasks in the main view and introducing a summary card improves task discoverability, reduces navigation effort, and helps users understand key information faster.',
     learned: (
@@ -51,17 +51,17 @@ const phaseTwo = [
 
 const lessons = [
   {
-    title: 'Slow Down to Move Fast',
+    title: 'Slow down to move fast',
     body: 'Research investment at the start saves far more time than jumping straight to UI.',
     icon: assets.lessonSlow,
   },
   {
-    title: 'Push Back With Evidence',
+    title: 'Push back with evidence',
     body: 'Research findings gave us the credibility to defend a research-first approach to stakeholders.',
     icon: assets.lessonEvidence,
   },
   {
-    title: 'Design Is Strategy',
+    title: 'Design is strategy',
     body: 'This project was never just a redesign it was a platform transformation that design led.',
     icon: assets.lessonStrategy,
   },
@@ -99,18 +99,18 @@ export function MidOfficeDemo() {
 
         {rounds.map((round) => (
           <div key={round.title}>
-            <h3 className="wp-subhead">{round.title}</h3>
+            <h3 className="wp-h3 wp-subhead">{round.title}</h3>
             <div className="mo-cards-3">
               <article className="wp-card">
-                <h3 className="wp-card__title">WHAT WE TESTED</h3>
+                <h3 className="wp-card__title">What we tested</h3>
                 <p className="wp-body">{round.tested}</p>
               </article>
               <article className="wp-card">
-                <h3 className="wp-card__title">WHAT WE LEARNED</h3>
+                <h3 className="wp-card__title">What we learned</h3>
                 <p className="wp-body">{round.learned}</p>
               </article>
               <article className="wp-card">
-                <h3 className="wp-card__title">HOW IT CHANGED</h3>
+                <h3 className="wp-card__title">How it changed</h3>
                 <p className="wp-body">{round.changed}</p>
               </article>
             </div>
@@ -163,7 +163,7 @@ export function MidOfficeStatus() {
           <article className="wp-card">
             <h3 className="mo-phase__title">
               <span className="wp-num">01</span>
-              PHASE 1: FOUNDATION & SEAMLESS TRANSITION
+              Phase 1: foundation & seamless transition
             </h3>
             <p className="wp-body">
               We introduced a modern interface by migrating all view-only experiences to the new
@@ -181,7 +181,7 @@ export function MidOfficeStatus() {
           <article className="wp-card">
             <h3 className="mo-phase__title">
               <span className="wp-num">02</span>
-              PHASE 2: INCREMENTAL EXPERIENCE TRANSFORMATION
+              Phase 2: incremental experience transformation
             </h3>
             <p className="wp-body">
               With the new foundation in place, we gradually replaced legacy forms and editing
@@ -262,15 +262,5 @@ export function MidOfficeReflection() {
 }
 
 export function MidOfficeEnd() {
-  return (
-    <section className="wp-end" aria-label="End of case study">
-      <div className="page-container">
-        <h2>you&apos;ve reached the end!</h2>
-        <p>Thanks for your attention :)</p>
-        <Button icon={false} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-          BACK TO THE TOP
-        </Button>
-      </div>
-    </section>
-  );
+  return <CaseStudyEnd nextLabel="APPLICANTS" nextHref="/projects/applicants" />;
 }

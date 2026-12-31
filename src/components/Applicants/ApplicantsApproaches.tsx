@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { WebPortalLightbox } from '../WebPortal/WebPortalLightbox';
 import { assets } from './applicantsAssets';
 
@@ -34,7 +35,7 @@ export function ApplicantsApproaches() {
             <div className="ap-option__body">
               <div className="ap-option__heading">
                 <h3>Option 1 · A guided applicant experience</h3>
-                <span className="ap-tag ap-tag--chosen">Chosen</span>
+                <Tag variant="colorful" color="green" label="Chosen" />
               </div>
               <p>
                 Keep the page structure and tabs. Add a clear instruction, an applicant
@@ -59,7 +60,7 @@ export function ApplicantsApproaches() {
             <div className="ap-option__body">
               <div className="ap-option__heading">
                 <h3>Option 2 · All applicants on one page</h3>
-                <span className="ap-tag ap-tag--parked">Parked for later</span>
+                <Tag variant="colorful" color="blue" label="Parked for later" />
               </div>
               <p>
                 Each applicant in their own card, status visible at a glance. Well received

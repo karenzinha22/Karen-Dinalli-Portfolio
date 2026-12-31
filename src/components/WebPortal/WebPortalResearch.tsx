@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { WebPortalBand } from './WebPortalContext';
 import { H, Label } from './WebPortalPrimitives';
 
@@ -58,7 +59,7 @@ export function WebPortalResearch() {
           <article className="wp-card wp-finding">
             <div className="wp-finding__head">
               <h3>🔍 Search</h3>
-              <span className="wp-tag wp-tag--gold">HIGH FREQUENCY</span>
+              <Tag variant="colorful" color="gold" label="HIGH FREQUENCY" />
             </div>
             <p className="wp-finding__meta">8 of 12 sessions cited search pain</p>
             <ul>
@@ -87,7 +88,7 @@ export function WebPortalResearch() {
           <article className="wp-card wp-finding">
             <div className="wp-finding__head">
               <h3>👷‍♀️ Client Details</h3>
-              <span className="wp-tag wp-tag--red">CRITICAL</span>
+              <Tag variant="colorful" color="red" label="CRITICAL" />
             </div>
             <p className="wp-finding__meta">6 of 12 sessions cited client details pain</p>
             <ul>
@@ -119,8 +120,8 @@ export function WebPortalResearch() {
           </div>
           <div className="wp-principles">
             <article className="wp-card">
-              <h3 className="wp-principle-title">SAME PATTERNS, EVERYWHERE</h3>
-              <span className="wp-tag wp-tag--slate">PREDICTABLE</span>
+              <h3 className="wp-principle-title">Same patterns, everywhere</h3>
+              <Tag variant="discipline" label="PREDICTABLE" />
               <p className="wp-body" style={{ marginTop: '0.75rem' }}>
                 Filters, search, layouts, tables, and terminology must behave consistently across
                 every screen. Users should never have to re-learn the same interaction in a
@@ -128,16 +129,16 @@ export function WebPortalResearch() {
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-principle-title">SHOW ME WHAT I NEED, WHERE I AM</h3>
-              <span className="wp-tag wp-tag--slate">CONTEXTUAL</span>
+              <h3 className="wp-principle-title">Show me what I need, where I am</h3>
+              <Tag variant="discipline" label="CONTEXTUAL" />
               <p className="wp-body" style={{ marginTop: '0.75rem' }}>
                 The right information must be available at the point of action, not two tabs away.
                 Users shouldn't need a second screen to make a confident decision.
               </p>
             </article>
             <article className="wp-card">
-              <h3 className="wp-principle-title">I CAN RELY ON WHAT I SEE</h3>
-              <span className="wp-tag wp-tag--slate">TRUSTWORTHY</span>
+              <h3 className="wp-principle-title">I can rely on what I see</h3>
+              <Tag variant="discipline" label="TRUSTWORTHY" />
               <p className="wp-body" style={{ marginTop: '0.75rem' }}>
                 Session state, audit trails, contact context and account status must be accurate
                 and stable. If users can't trust the data on screen, every action becomes a risk.

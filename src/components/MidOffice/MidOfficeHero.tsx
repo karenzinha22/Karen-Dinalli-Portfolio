@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { Tag } from '../Tag/Tag';
 import { assets } from './midofficeAssets';
 
 export function MidOfficeHero() {
@@ -14,7 +15,12 @@ export function MidOfficeHero() {
         <div className="wp-hero__rule" />
 
         <div className="wp-hero__intro">
-          <p className="wp-hero__badge">SHIPPED</p>
+          <Tag
+            variant="status"
+            status="published"
+            label="SHIPPED"
+            className="wp-hero__badge"
+          />
           <h1 id="midoffice-heading" className="wp-hero__title">
             MidOffice
           </h1>
@@ -43,10 +49,7 @@ export function MidOfficeHero() {
             </dd>
           </div>
           <div>
-            <dt>
-              <span className="wp-d-inline">Year</span>
-              <span className="wp-m-inline">YEAR</span>
-            </dt>
+            <dt>YEAR</dt>
             <dd>2025-2026</dd>
           </div>
         </dl>

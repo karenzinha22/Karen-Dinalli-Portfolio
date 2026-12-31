@@ -1,3 +1,4 @@
+import { Tag } from '../Tag/Tag';
 import { WebPortalCaseVideo } from './WebPortalCaseVideo';
 import { Label } from './WebPortalPrimitives';
 import { WebPortalLightbox } from './WebPortalLightbox';
@@ -69,7 +70,7 @@ export function WebPortalAudit() {
                 <img src={assets.audit0} alt="Annotated UX audit of the legacy Web Portal" />
               </WebPortalLightbox>
             </div>
-            <p className="wp-quote-rule">
+            <p className="wp-caption wp-caption--center">
               Too much, without structure — the legacy Web Portal exposes complex workflows
               without clear navigation or context, slowing users down and reducing confidence in
               their actions.
@@ -102,7 +103,7 @@ export function WebPortalAudit() {
                 />
               </WebPortalLightbox>
             </div>
-            <p className="wp-caption">
+            <p className="wp-caption wp-caption--center">
               *Mockups created with Claude, V0, and Lovable. Prompts were developed using ChatGPT,
               enabling us to generate and explore multiple variations of the concept.
             </p>
@@ -193,7 +194,7 @@ export function WebPortalWorkshop() {
             <div className="wp-option__body">
               <div className="wp-option__heading">
                 <h3>Option 1 · Focused client search</h3>
-                <span className="wp-option__tag wp-option__tag--chosen">CHOSEN</span>
+                <Tag variant="colorful" color="green" label="CHOSEN" />
               </div>
               <p>
                 A clean Clients page focused on search and recently searched clients, with results
@@ -227,7 +228,7 @@ export function WebPortalWorkshop() {
             <div className="wp-option__body">
               <div className="wp-option__heading">
                 <h3>Option 2 · Search and recent activity</h3>
-                <span className="wp-option__tag wp-option__tag--parked">NOT SELECTED</span>
+                <Tag variant="colorful" color="red" label="NOT SELECTED" />
               </div>
               <p>
                 This direction combined the search area with two additional sections: recent client
@@ -269,9 +270,9 @@ export function WebPortalDesign() {
           product.
         </p>
 
-        <h3 className="wp-subhead">SEARCH EXPERIENCE</h3>
+        <h3 className="wp-h3 wp-subhead">Search experience</h3>
         <article className="wp-card wp-outcomes">
-          <h3>INTENDED SEARCH BENEFITS</h3>
+          <h3>Intended search benefits</h3>
           <ul>
             <li>Instant client discovery with real-time search results as the user types.</li>
             <li>
